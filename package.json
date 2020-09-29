@@ -17,7 +17,7 @@
     "url": "git+https://bitbucket.org/project-alkemi/alkemi-earn-protocol.git"
   },
   "author": "Alkemi AI Inc.",
-  "license": "ISC",
+  "license": "BSD 3-Clause License",
   "bugs": {
     "url": "https://alkemi.atlassian.net/jira/software/c/projects/PROT/issues"
   },
