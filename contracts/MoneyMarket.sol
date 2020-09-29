@@ -9,7 +9,7 @@ import "./SafeToken.sol";
 contract MoneyMarket is Exponential, SafeToken {
 
     uint constant initialInterestIndex = 10 ** 18;
-    uint constant defaultOriginationFee = 0; // default is zero bps
+    uint constant defaultOriginationFee = 0; // default is zero <bps></bps>
 
     uint constant minimumCollateralRatioMantissa = 11 * (10 ** 17); // 1.1
     uint constant maximumLiquidationDiscountMantissa = (10 ** 17); // 0.1
@@ -242,8 +242,8 @@ contract MoneyMarket is Exponential, SafeToken {
 
     /**
      * @dev KYC Integration
+     * need kyc admins, kyc customers, modifier for kyc admin and kyc customers, function to add kyc admin and remove them by admin
      */
-    //need kyc admins, kyc custoemrs, modifier for kyc admin and kyc customers, function to add kyc admin and remove them by admin
     mapping(address=>bool) private KYCAdmins;
     mapping(address=>bool) private customersWithKYC;
 
