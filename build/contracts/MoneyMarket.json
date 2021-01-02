@@ -1992,7 +1992,7 @@
                               "name": "msg",
                               "nodeType": "Identifier",
                               "overloadedDeclarations": [],
-                              "referencedDeclaration": 13137,
+                              "referencedDeclaration": 12400,
                               "src": "1237:3:13",
                               "typeDescriptions": {
                                 "typeIdentifier": "t_magic_message",
@@ -2995,10 +2995,10 @@
                       "name": "revert",
                       "nodeType": "Identifier",
                       "overloadedDeclarations": [
-                        13142,
-                        13143
+                        12405,
+                        12406
                       ],
-                      "referencedDeclaration": 13142,
+                      "referencedDeclaration": 12405,
                       "src": "2080:6:13",
                       "typeDescriptions": {
                         "typeIdentifier": "t_function_revert_pure$__$returns$__$",
@@ -8769,7 +8769,7 @@
                               "name": "msg",
                               "nodeType": "Identifier",
                               "overloadedDeclarations": [],
-                              "referencedDeclaration": 13137,
+                              "referencedDeclaration": 12400,
                               "src": "18412:3:13",
                               "typeDescriptions": {
                                 "typeIdentifier": "t_magic_message",
@@ -8837,7 +8837,7 @@
                               "name": "msg",
                               "nodeType": "Identifier",
                               "overloadedDeclarations": [],
-                              "referencedDeclaration": 13137,
+                              "referencedDeclaration": 12400,
                               "src": "18444:3:13",
                               "typeDescriptions": {
                                 "typeIdentifier": "t_magic_message",
@@ -8909,10 +8909,10 @@
                       "name": "require",
                       "nodeType": "Identifier",
                       "overloadedDeclarations": [
-                        13140,
-                        13141
+                        12403,
+                        12404
                       ],
-                      "referencedDeclaration": 13141,
+                      "referencedDeclaration": 12404,
                       "src": "18404:7:13",
                       "typeDescriptions": {
                         "typeIdentifier": "t_function_require_pure$_t_bool_$_t_string_memory_ptr_$returns$__$",
@@ -9190,7 +9190,7 @@
                           "name": "msg",
                           "nodeType": "Identifier",
                           "overloadedDeclarations": [],
-                          "referencedDeclaration": 13137,
+                          "referencedDeclaration": 12400,
                           "src": "18890:3:13",
                           "typeDescriptions": {
                             "typeIdentifier": "t_magic_message",
@@ -9260,7 +9260,7 @@
                                   "name": "msg",
                                   "nodeType": "Identifier",
                                   "overloadedDeclarations": [],
-                                  "referencedDeclaration": 13137,
+                                  "referencedDeclaration": 12400,
                                   "src": "19041:3:13",
                                   "typeDescriptions": {
                                     "typeIdentifier": "t_magic_message",
@@ -9326,10 +9326,10 @@
                             "name": "require",
                             "nodeType": "Identifier",
                             "overloadedDeclarations": [
-                              13140,
-                              13141
+                              12403,
+                              12404
                             ],
-                            "referencedDeclaration": 13141,
+                            "referencedDeclaration": 12404,
                             "src": "19023:7:13",
                             "typeDescriptions": {
                               "typeIdentifier": "t_function_require_pure$_t_bool_$_t_string_memory_ptr_$returns$__$",
@@ -9532,7 +9532,7 @@
                           "name": "msg",
                           "nodeType": "Identifier",
                           "overloadedDeclarations": [],
-                          "referencedDeclaration": 13137,
+                          "referencedDeclaration": 12400,
                           "src": "19341:3:13",
                           "typeDescriptions": {
                             "typeIdentifier": "t_magic_message",
@@ -9602,7 +9602,7 @@
                                   "name": "msg",
                                   "nodeType": "Identifier",
                                   "overloadedDeclarations": [],
-                                  "referencedDeclaration": 13137,
+                                  "referencedDeclaration": 12400,
                                   "src": "19584:3:13",
                                   "typeDescriptions": {
                                     "typeIdentifier": "t_magic_message",
@@ -9668,10 +9668,10 @@
                             "name": "require",
                             "nodeType": "Identifier",
                             "overloadedDeclarations": [
-                              13140,
-                              13141
+                              12403,
+                              12404
                             ],
-                            "referencedDeclaration": 13141,
+                            "referencedDeclaration": 12404,
                             "src": "19559:7:13",
                             "typeDescriptions": {
                               "typeIdentifier": "t_function_require_pure$_t_bool_$_t_string_memory_ptr_$returns$__$",
@@ -9723,7 +9723,7 @@
                                 "name": "msg",
                                 "nodeType": "Identifier",
                                 "overloadedDeclarations": [],
-                                "referencedDeclaration": 13137,
+                                "referencedDeclaration": 12400,
                                 "src": "19386:3:13",
                                 "typeDescriptions": {
                                   "typeIdentifier": "t_magic_message",
@@ -9752,7 +9752,7 @@
                                 "name": "msg",
                                 "nodeType": "Identifier",
                                 "overloadedDeclarations": [],
-                                "referencedDeclaration": 13137,
+                                "referencedDeclaration": 12400,
                                 "src": "19397:3:13",
                                 "typeDescriptions": {
                                   "typeIdentifier": "t_magic_message",
@@ -9961,7 +9961,7 @@
                         "name": "msg",
                         "nodeType": "Identifier",
                         "overloadedDeclarations": [],
-                        "referencedDeclaration": 13137,
+                        "referencedDeclaration": 12400,
                         "src": "19863:3:13",
                         "typeDescriptions": {
                           "typeIdentifier": "t_magic_message",
@@ -10433,7 +10433,7 @@
                         "name": "msg",
                         "nodeType": "Identifier",
                         "overloadedDeclarations": [],
-                        "referencedDeclaration": 13137,
+                        "referencedDeclaration": 12400,
                         "src": "20353:3:13",
                         "typeDescriptions": {
                           "typeIdentifier": "t_magic_message",
@@ -11819,7 +11819,7 @@
                           "name": "msg",
                           "nodeType": "Identifier",
                           "overloadedDeclarations": [],
-                          "referencedDeclaration": 13137,
+                          "referencedDeclaration": 12400,
                           "src": "21861:3:13",
                           "typeDescriptions": {
                             "typeIdentifier": "t_magic_message",
@@ -11889,7 +11889,7 @@
                                   "name": "msg",
                                   "nodeType": "Identifier",
                                   "overloadedDeclarations": [],
-                                  "referencedDeclaration": 13137,
+                                  "referencedDeclaration": 12400,
                                   "src": "22016:3:13",
                                   "typeDescriptions": {
                                     "typeIdentifier": "t_magic_message",
@@ -11955,10 +11955,10 @@
                             "name": "require",
                             "nodeType": "Identifier",
                             "overloadedDeclarations": [
-                              13140,
-                              13141
+                              12403,
+                              12404
                             ],
-                            "referencedDeclaration": 13141,
+                            "referencedDeclaration": 12404,
                             "src": "21996:7:13",
                             "typeDescriptions": {
                               "typeIdentifier": "t_function_require_pure$_t_bool_$_t_string_memory_ptr_$returns$__$",
@@ -12145,7 +12145,7 @@
                         "name": "msg",
                         "nodeType": "Identifier",
                         "overloadedDeclarations": [],
-                        "referencedDeclaration": 13137,
+                        "referencedDeclaration": 12400,
                         "src": "22300:3:13",
                         "typeDescriptions": {
                           "typeIdentifier": "t_magic_message",
@@ -12617,7 +12617,7 @@
                         "name": "msg",
                         "nodeType": "Identifier",
                         "overloadedDeclarations": [],
-                        "referencedDeclaration": 13137,
+                        "referencedDeclaration": 12400,
                         "src": "22805:3:13",
                         "typeDescriptions": {
                           "typeIdentifier": "t_magic_message",
@@ -13430,7 +13430,7 @@
                       "name": "block",
                       "nodeType": "Identifier",
                       "overloadedDeclarations": [],
-                      "referencedDeclaration": 13127,
+                      "referencedDeclaration": 12390,
                       "src": "23775:5:13",
                       "typeDescriptions": {
                         "typeIdentifier": "t_magic_block",
@@ -20386,7 +20386,7 @@
                         "name": "msg",
                         "nodeType": "Identifier",
                         "overloadedDeclarations": [],
-                        "referencedDeclaration": 13137,
+                        "referencedDeclaration": 12400,
                         "src": "32493:3:13",
                         "typeDescriptions": {
                           "typeIdentifier": "t_magic_message",
@@ -20892,7 +20892,7 @@
                         "name": "msg",
                         "nodeType": "Identifier",
                         "overloadedDeclarations": [],
-                        "referencedDeclaration": 13137,
+                        "referencedDeclaration": 12400,
                         "src": "33321:3:13",
                         "typeDescriptions": {
                           "typeIdentifier": "t_magic_message",
@@ -21221,7 +21221,7 @@
                           "name": "msg",
                           "nodeType": "Identifier",
                           "overloadedDeclarations": [],
-                          "referencedDeclaration": 13137,
+                          "referencedDeclaration": 12400,
                           "src": "33700:3:13",
                           "typeDescriptions": {
                             "typeIdentifier": "t_magic_message",
@@ -21438,7 +21438,7 @@
                         "name": "msg",
                         "nodeType": "Identifier",
                         "overloadedDeclarations": [],
-                        "referencedDeclaration": 13137,
+                        "referencedDeclaration": 12400,
                         "src": "34115:3:13",
                         "typeDescriptions": {
                           "typeIdentifier": "t_magic_message",
@@ -22026,7 +22026,7 @@
                         "name": "msg",
                         "nodeType": "Identifier",
                         "overloadedDeclarations": [],
-                        "referencedDeclaration": 13137,
+                        "referencedDeclaration": 12400,
                         "src": "35142:3:13",
                         "typeDescriptions": {
                           "typeIdentifier": "t_magic_message",
@@ -22668,10 +22668,10 @@
                       "name": "require",
                       "nodeType": "Identifier",
                       "overloadedDeclarations": [
-                        13140,
-                        13141
+                        12403,
+                        12404
                       ],
-                      "referencedDeclaration": 13140,
+                      "referencedDeclaration": 12403,
                       "src": "36072:7:13",
                       "typeDescriptions": {
                         "typeIdentifier": "t_function_require_pure$_t_bool_$returns$__$",
@@ -23687,10 +23687,10 @@
                       "name": "require",
                       "nodeType": "Identifier",
                       "overloadedDeclarations": [
-                        13140,
-                        13141
+                        12403,
+                        12404
                       ],
-                      "referencedDeclaration": 13140,
+                      "referencedDeclaration": 12403,
                       "src": "37261:7:13",
                       "typeDescriptions": {
                         "typeIdentifier": "t_function_require_pure$_t_bool_$returns$__$",
@@ -23970,10 +23970,10 @@
                       "name": "require",
                       "nodeType": "Identifier",
                       "overloadedDeclarations": [
-                        13140,
-                        13141
+                        12403,
+                        12404
                       ],
-                      "referencedDeclaration": 13140,
+                      "referencedDeclaration": 12403,
                       "src": "37513:7:13",
                       "typeDescriptions": {
                         "typeIdentifier": "t_function_require_pure$_t_bool_$returns$__$",
@@ -24727,10 +24727,10 @@
                       "name": "require",
                       "nodeType": "Identifier",
                       "overloadedDeclarations": [
-                        13140,
-                        13141
+                        12403,
+                        12404
                       ],
-                      "referencedDeclaration": 13140,
+                      "referencedDeclaration": 12403,
                       "src": "38557:7:13",
                       "typeDescriptions": {
                         "typeIdentifier": "t_function_require_pure$_t_bool_$returns$__$",
@@ -25010,10 +25010,10 @@
                       "name": "require",
                       "nodeType": "Identifier",
                       "overloadedDeclarations": [
-                        13140,
-                        13141
+                        12403,
+                        12404
                       ],
-                      "referencedDeclaration": 13140,
+                      "referencedDeclaration": 12403,
                       "src": "38809:7:13",
                       "typeDescriptions": {
                         "typeIdentifier": "t_function_require_pure$_t_bool_$returns$__$",
@@ -25192,7 +25192,7 @@
                         "name": "msg",
                         "nodeType": "Identifier",
                         "overloadedDeclarations": [],
-                        "referencedDeclaration": 13137,
+                        "referencedDeclaration": 12400,
                         "src": "39393:3:13",
                         "typeDescriptions": {
                           "typeIdentifier": "t_magic_message",
@@ -26702,7 +26702,7 @@
                         "name": "msg",
                         "nodeType": "Identifier",
                         "overloadedDeclarations": [],
-                        "referencedDeclaration": 13137,
+                        "referencedDeclaration": 12400,
                         "src": "41102:3:13",
                         "typeDescriptions": {
                           "typeIdentifier": "t_magic_message",
@@ -27348,7 +27348,7 @@
                         "name": "msg",
                         "nodeType": "Identifier",
                         "overloadedDeclarations": [],
-                        "referencedDeclaration": 13137,
+                        "referencedDeclaration": 12400,
                         "src": "42732:3:13",
                         "typeDescriptions": {
                           "typeIdentifier": "t_magic_message",
@@ -28613,7 +28613,7 @@
                       "name": "assert",
                       "nodeType": "Identifier",
                       "overloadedDeclarations": [],
-                      "referencedDeclaration": 13126,
+                      "referencedDeclaration": 12389,
                       "src": "44489:6:13",
                       "typeDescriptions": {
                         "typeIdentifier": "t_function_assert_pure$_t_bool_$returns$__$",
@@ -29446,7 +29446,7 @@
                         "name": "msg",
                         "nodeType": "Identifier",
                         "overloadedDeclarations": [],
-                        "referencedDeclaration": 13137,
+                        "referencedDeclaration": 12400,
                         "src": "45862:3:13",
                         "typeDescriptions": {
                           "typeIdentifier": "t_magic_message",
@@ -30003,7 +30003,7 @@
                         "name": "msg",
                         "nodeType": "Identifier",
                         "overloadedDeclarations": [],
-                        "referencedDeclaration": 13137,
+                        "referencedDeclaration": 12400,
                         "src": "46712:3:13",
                         "typeDescriptions": {
                           "typeIdentifier": "t_magic_message",
@@ -30531,7 +30531,7 @@
                         "name": "msg",
                         "nodeType": "Identifier",
                         "overloadedDeclarations": [],
-                        "referencedDeclaration": 13137,
+                        "referencedDeclaration": 12400,
                         "src": "47695:3:13",
                         "typeDescriptions": {
                           "typeIdentifier": "t_magic_message",
@@ -32214,7 +32214,7 @@
                         "name": "msg",
                         "nodeType": "Identifier",
                         "overloadedDeclarations": [],
-                        "referencedDeclaration": 13137,
+                        "referencedDeclaration": 12400,
                         "src": "49612:3:13",
                         "typeDescriptions": {
                           "typeIdentifier": "t_magic_message",
@@ -33461,7 +33461,7 @@
                                 "name": "msg",
                                 "nodeType": "Identifier",
                                 "overloadedDeclarations": [],
-                                "referencedDeclaration": 13137,
+                                "referencedDeclaration": 12400,
                                 "src": "51491:3:13",
                                 "typeDescriptions": {
                                   "typeIdentifier": "t_magic_message",
@@ -33490,7 +33490,7 @@
                                 "name": "msg",
                                 "nodeType": "Identifier",
                                 "overloadedDeclarations": [],
-                                "referencedDeclaration": 13137,
+                                "referencedDeclaration": 12400,
                                 "src": "51502:3:13",
                                 "typeDescriptions": {
                                   "typeIdentifier": "t_magic_message",
@@ -33798,7 +33798,7 @@
                           "name": "msg",
                           "nodeType": "Identifier",
                           "overloadedDeclarations": [],
-                          "referencedDeclaration": 13137,
+                          "referencedDeclaration": 12400,
                           "src": "51706:3:13",
                           "typeDescriptions": {
                             "typeIdentifier": "t_magic_message",
@@ -34034,7 +34034,7 @@
                                 "name": "msg",
                                 "nodeType": "Identifier",
                                 "overloadedDeclarations": [],
-                                "referencedDeclaration": 13137,
+                                "referencedDeclaration": 12400,
                                 "src": "52107:3:13",
                                 "typeDescriptions": {
                                   "typeIdentifier": "t_magic_message",
@@ -34063,7 +34063,7 @@
                                 "name": "msg",
                                 "nodeType": "Identifier",
                                 "overloadedDeclarations": [],
-                                "referencedDeclaration": 13137,
+                                "referencedDeclaration": 12400,
                                 "src": "52118:3:13",
                                 "typeDescriptions": {
                                   "typeIdentifier": "t_magic_message",
@@ -34299,7 +34299,7 @@
                                 "name": "msg",
                                 "nodeType": "Identifier",
                                 "overloadedDeclarations": [],
-                                "referencedDeclaration": 13137,
+                                "referencedDeclaration": 12400,
                                 "src": "52456:3:13",
                                 "typeDescriptions": {
                                   "typeIdentifier": "t_magic_message",
@@ -34328,7 +34328,7 @@
                                 "name": "msg",
                                 "nodeType": "Identifier",
                                 "overloadedDeclarations": [],
-                                "referencedDeclaration": 13137,
+                                "referencedDeclaration": 12400,
                                 "src": "52467:3:13",
                                 "typeDescriptions": {
                                   "typeIdentifier": "t_magic_message",
@@ -34437,7 +34437,7 @@
                                   "name": "msg",
                                   "nodeType": "Identifier",
                                   "overloadedDeclarations": [],
-                                  "referencedDeclaration": 13137,
+                                  "referencedDeclaration": 12400,
                                   "src": "52520:3:13",
                                   "typeDescriptions": {
                                     "typeIdentifier": "t_magic_message",
@@ -35014,7 +35014,7 @@
                                 "name": "msg",
                                 "nodeType": "Identifier",
                                 "overloadedDeclarations": [],
-                                "referencedDeclaration": 13137,
+                                "referencedDeclaration": 12400,
                                 "src": "53004:3:13",
                                 "typeDescriptions": {
                                   "typeIdentifier": "t_magic_message",
@@ -35043,7 +35043,7 @@
                                 "name": "msg",
                                 "nodeType": "Identifier",
                                 "overloadedDeclarations": [],
-                                "referencedDeclaration": 13137,
+                                "referencedDeclaration": 12400,
                                 "src": "53015:3:13",
                                 "typeDescriptions": {
                                   "typeIdentifier": "t_magic_message",
@@ -35489,7 +35489,7 @@
                                 "name": "msg",
                                 "nodeType": "Identifier",
                                 "overloadedDeclarations": [],
-                                "referencedDeclaration": 13137,
+                                "referencedDeclaration": 12400,
                                 "src": "53328:3:13",
                                 "typeDescriptions": {
                                   "typeIdentifier": "t_magic_message",
@@ -35518,7 +35518,7 @@
                                 "name": "msg",
                                 "nodeType": "Identifier",
                                 "overloadedDeclarations": [],
-                                "referencedDeclaration": 13137,
+                                "referencedDeclaration": 12400,
                                 "src": "53339:3:13",
                                 "typeDescriptions": {
                                   "typeIdentifier": "t_magic_message",
@@ -35915,7 +35915,7 @@
                                 "name": "msg",
                                 "nodeType": "Identifier",
                                 "overloadedDeclarations": [],
-                                "referencedDeclaration": 13137,
+                                "referencedDeclaration": 12400,
                                 "src": "53611:3:13",
                                 "typeDescriptions": {
                                   "typeIdentifier": "t_magic_message",
@@ -35944,7 +35944,7 @@
                                 "name": "msg",
                                 "nodeType": "Identifier",
                                 "overloadedDeclarations": [],
-                                "referencedDeclaration": 13137,
+                                "referencedDeclaration": 12400,
                                 "src": "53622:3:13",
                                 "typeDescriptions": {
                                   "typeIdentifier": "t_magic_message",
@@ -36390,7 +36390,7 @@
                                 "name": "msg",
                                 "nodeType": "Identifier",
                                 "overloadedDeclarations": [],
-                                "referencedDeclaration": 13137,
+                                "referencedDeclaration": 12400,
                                 "src": "54061:3:13",
                                 "typeDescriptions": {
                                   "typeIdentifier": "t_magic_message",
@@ -36419,7 +36419,7 @@
                                 "name": "msg",
                                 "nodeType": "Identifier",
                                 "overloadedDeclarations": [],
-                                "referencedDeclaration": 13137,
+                                "referencedDeclaration": 12400,
                                 "src": "54072:3:13",
                                 "typeDescriptions": {
                                   "typeIdentifier": "t_magic_message",
@@ -36914,7 +36914,7 @@
                                 "name": "msg",
                                 "nodeType": "Identifier",
                                 "overloadedDeclarations": [],
-                                "referencedDeclaration": 13137,
+                                "referencedDeclaration": 12400,
                                 "src": "54474:3:13",
                                 "typeDescriptions": {
                                   "typeIdentifier": "t_magic_message",
@@ -36943,7 +36943,7 @@
                                 "name": "msg",
                                 "nodeType": "Identifier",
                                 "overloadedDeclarations": [],
-                                "referencedDeclaration": 13137,
+                                "referencedDeclaration": 12400,
                                 "src": "54485:3:13",
                                 "typeDescriptions": {
                                   "typeIdentifier": "t_magic_message",
@@ -37394,7 +37394,7 @@
                                 "name": "msg",
                                 "nodeType": "Identifier",
                                 "overloadedDeclarations": [],
-                                "referencedDeclaration": 13137,
+                                "referencedDeclaration": 12400,
                                 "src": "54958:3:13",
                                 "typeDescriptions": {
                                   "typeIdentifier": "t_magic_message",
@@ -37423,7 +37423,7 @@
                                 "name": "msg",
                                 "nodeType": "Identifier",
                                 "overloadedDeclarations": [],
-                                "referencedDeclaration": 13137,
+                                "referencedDeclaration": 12400,
                                 "src": "54969:3:13",
                                 "typeDescriptions": {
                                   "typeIdentifier": "t_magic_message",
@@ -37903,7 +37903,7 @@
                                 "name": "msg",
                                 "nodeType": "Identifier",
                                 "overloadedDeclarations": [],
-                                "referencedDeclaration": 13137,
+                                "referencedDeclaration": 12400,
                                 "src": "55401:3:13",
                                 "typeDescriptions": {
                                   "typeIdentifier": "t_magic_message",
@@ -37932,7 +37932,7 @@
                                 "name": "msg",
                                 "nodeType": "Identifier",
                                 "overloadedDeclarations": [],
-                                "referencedDeclaration": 13137,
+                                "referencedDeclaration": 12400,
                                 "src": "55412:3:13",
                                 "typeDescriptions": {
                                   "typeIdentifier": "t_magic_message",
@@ -38383,7 +38383,7 @@
                                 "name": "msg",
                                 "nodeType": "Identifier",
                                 "overloadedDeclarations": [],
-                                "referencedDeclaration": 13137,
+                                "referencedDeclaration": 12400,
                                 "src": "55765:3:13",
                                 "typeDescriptions": {
                                   "typeIdentifier": "t_magic_message",
@@ -38412,7 +38412,7 @@
                                 "name": "msg",
                                 "nodeType": "Identifier",
                                 "overloadedDeclarations": [],
-                                "referencedDeclaration": 13137,
+                                "referencedDeclaration": 12400,
                                 "src": "55776:3:13",
                                 "typeDescriptions": {
                                   "typeIdentifier": "t_magic_message",
@@ -38636,7 +38636,7 @@
                               "name": "msg",
                               "nodeType": "Identifier",
                               "overloadedDeclarations": [],
-                              "referencedDeclaration": 13137,
+                              "referencedDeclaration": 12400,
                               "src": "56620:3:13",
                               "typeDescriptions": {
                                 "typeIdentifier": "t_magic_message",
@@ -38695,7 +38695,7 @@
                                       "name": "msg",
                                       "nodeType": "Identifier",
                                       "overloadedDeclarations": [],
-                                      "referencedDeclaration": 13137,
+                                      "referencedDeclaration": 12400,
                                       "src": "57003:3:13",
                                       "typeDescriptions": {
                                         "typeIdentifier": "t_magic_message",
@@ -38724,7 +38724,7 @@
                                       "name": "msg",
                                       "nodeType": "Identifier",
                                       "overloadedDeclarations": [],
-                                      "referencedDeclaration": 13137,
+                                      "referencedDeclaration": 12400,
                                       "src": "57014:3:13",
                                       "typeDescriptions": {
                                         "typeIdentifier": "t_magic_message",
@@ -38944,7 +38944,7 @@
                                       "name": "msg",
                                       "nodeType": "Identifier",
                                       "overloadedDeclarations": [],
-                                      "referencedDeclaration": 13137,
+                                      "referencedDeclaration": 12400,
                                       "src": "56689:3:13",
                                       "typeDescriptions": {
                                         "typeIdentifier": "t_magic_message",
@@ -38973,7 +38973,7 @@
                                       "name": "msg",
                                       "nodeType": "Identifier",
                                       "overloadedDeclarations": [],
-                                      "referencedDeclaration": 13137,
+                                      "referencedDeclaration": 12400,
                                       "src": "56700:3:13",
                                       "typeDescriptions": {
                                         "typeIdentifier": "t_magic_message",
@@ -39106,7 +39106,7 @@
                                             "name": "msg",
                                             "nodeType": "Identifier",
                                             "overloadedDeclarations": [],
-                                            "referencedDeclaration": 13137,
+                                            "referencedDeclaration": 12400,
                                             "src": "56788:3:13",
                                             "typeDescriptions": {
                                               "typeIdentifier": "t_magic_message",
@@ -39135,7 +39135,7 @@
                                             "name": "msg",
                                             "nodeType": "Identifier",
                                             "overloadedDeclarations": [],
-                                            "referencedDeclaration": 13137,
+                                            "referencedDeclaration": 12400,
                                             "src": "56799:3:13",
                                             "typeDescriptions": {
                                               "typeIdentifier": "t_magic_message",
@@ -39329,7 +39329,7 @@
                                 "name": "msg",
                                 "nodeType": "Identifier",
                                 "overloadedDeclarations": [],
-                                "referencedDeclaration": 13137,
+                                "referencedDeclaration": 12400,
                                 "src": "56273:3:13",
                                 "typeDescriptions": {
                                   "typeIdentifier": "t_magic_message",
@@ -39358,7 +39358,7 @@
                                 "name": "msg",
                                 "nodeType": "Identifier",
                                 "overloadedDeclarations": [],
-                                "referencedDeclaration": 13137,
+                                "referencedDeclaration": 12400,
                                 "src": "56284:3:13",
                                 "typeDescriptions": {
                                   "typeIdentifier": "t_magic_message",
@@ -39467,7 +39467,7 @@
                                   "name": "msg",
                                   "nodeType": "Identifier",
                                   "overloadedDeclarations": [],
-                                  "referencedDeclaration": 13137,
+                                  "referencedDeclaration": 12400,
                                   "src": "56334:3:13",
                                   "typeDescriptions": {
                                     "typeIdentifier": "t_magic_message",
@@ -40432,7 +40432,7 @@
                           "name": "msg",
                           "nodeType": "Identifier",
                           "overloadedDeclarations": [],
-                          "referencedDeclaration": 13137,
+                          "referencedDeclaration": 12400,
                           "src": "57833:3:13",
                           "typeDescriptions": {
                             "typeIdentifier": "t_magic_message",
@@ -41093,7 +41093,7 @@
                         "name": "msg",
                         "nodeType": "Identifier",
                         "overloadedDeclarations": [],
-                        "referencedDeclaration": 13137,
+                        "referencedDeclaration": 12400,
                         "src": "58744:3:13",
                         "typeDescriptions": {
                           "typeIdentifier": "t_magic_message",
@@ -41778,7 +41778,7 @@
                           "name": "msg",
                           "nodeType": "Identifier",
                           "overloadedDeclarations": [],
-                          "referencedDeclaration": 13137,
+                          "referencedDeclaration": 12400,
                           "src": "59655:3:13",
                           "typeDescriptions": {
                             "typeIdentifier": "t_magic_message",
@@ -42056,7 +42056,7 @@
                             "name": "msg",
                             "nodeType": "Identifier",
                             "overloadedDeclarations": [],
-                            "referencedDeclaration": 13137,
+                            "referencedDeclaration": 12400,
                             "src": "60126:3:13",
                             "typeDescriptions": {
                               "typeIdentifier": "t_magic_message",
@@ -46886,7 +46886,7 @@
                                 "name": "msg",
                                 "nodeType": "Identifier",
                                 "overloadedDeclarations": [],
-                                "referencedDeclaration": 13137,
+                                "referencedDeclaration": 12400,
                                 "src": "66125:3:13",
                                 "typeDescriptions": {
                                   "typeIdentifier": "t_magic_message",
@@ -47153,7 +47153,7 @@
                                   "name": "msg",
                                   "nodeType": "Identifier",
                                   "overloadedDeclarations": [],
-                                  "referencedDeclaration": 13137,
+                                  "referencedDeclaration": 12400,
                                   "src": "65784:3:13",
                                   "typeDescriptions": {
                                     "typeIdentifier": "t_magic_message",
@@ -48134,7 +48134,7 @@
                           "name": "msg",
                           "nodeType": "Identifier",
                           "overloadedDeclarations": [],
-                          "referencedDeclaration": 13137,
+                          "referencedDeclaration": 12400,
                           "src": "67001:3:13",
                           "typeDescriptions": {
                             "typeIdentifier": "t_magic_message",
@@ -49770,7 +49770,7 @@
                             "name": "assert",
                             "nodeType": "Identifier",
                             "overloadedDeclarations": [],
-                            "referencedDeclaration": 13126,
+                            "referencedDeclaration": 12389,
                             "src": "69175:6:13",
                             "typeDescriptions": {
                               "typeIdentifier": "t_function_assert_pure$_t_bool_$returns$__$",
@@ -50127,7 +50127,7 @@
                             "name": "assert",
                             "nodeType": "Identifier",
                             "overloadedDeclarations": [],
-                            "referencedDeclaration": 13126,
+                            "referencedDeclaration": 12389,
                             "src": "68799:6:13",
                             "typeDescriptions": {
                               "typeIdentifier": "t_function_assert_pure$_t_bool_$returns$__$",
@@ -55151,7 +55151,7 @@
                                 "name": "msg",
                                 "nodeType": "Identifier",
                                 "overloadedDeclarations": [],
-                                "referencedDeclaration": 13137,
+                                "referencedDeclaration": 12400,
                                 "src": "75664:3:13",
                                 "typeDescriptions": {
                                   "typeIdentifier": "t_magic_message",
@@ -55180,7 +55180,7 @@
                                 "name": "msg",
                                 "nodeType": "Identifier",
                                 "overloadedDeclarations": [],
-                                "referencedDeclaration": 13137,
+                                "referencedDeclaration": 12400,
                                 "src": "75675:3:13",
                                 "typeDescriptions": {
                                   "typeIdentifier": "t_magic_message",
@@ -55525,7 +55525,7 @@
                           "name": "msg",
                           "nodeType": "Identifier",
                           "overloadedDeclarations": [],
-                          "referencedDeclaration": 13137,
+                          "referencedDeclaration": 12400,
                           "src": "75938:3:13",
                           "typeDescriptions": {
                             "typeIdentifier": "t_magic_message",
@@ -55984,7 +55984,7 @@
                                 "name": "msg",
                                 "nodeType": "Identifier",
                                 "overloadedDeclarations": [],
-                                "referencedDeclaration": 13137,
+                                "referencedDeclaration": 12400,
                                 "src": "76336:3:13",
                                 "typeDescriptions": {
                                   "typeIdentifier": "t_magic_message",
@@ -56013,7 +56013,7 @@
                                 "name": "msg",
                                 "nodeType": "Identifier",
                                 "overloadedDeclarations": [],
-                                "referencedDeclaration": 13137,
+                                "referencedDeclaration": 12400,
                                 "src": "76347:3:13",
                                 "typeDescriptions": {
                                   "typeIdentifier": "t_magic_message",
@@ -56459,7 +56459,7 @@
                                 "name": "msg",
                                 "nodeType": "Identifier",
                                 "overloadedDeclarations": [],
-                                "referencedDeclaration": 13137,
+                                "referencedDeclaration": 12400,
                                 "src": "76678:3:13",
                                 "typeDescriptions": {
                                   "typeIdentifier": "t_magic_message",
@@ -56488,7 +56488,7 @@
                                 "name": "msg",
                                 "nodeType": "Identifier",
                                 "overloadedDeclarations": [],
-                                "referencedDeclaration": 13137,
+                                "referencedDeclaration": 12400,
                                 "src": "76689:3:13",
                                 "typeDescriptions": {
                                   "typeIdentifier": "t_magic_message",
@@ -56889,7 +56889,7 @@
                                       "name": "msg",
                                       "nodeType": "Identifier",
                                       "overloadedDeclarations": [],
-                                      "referencedDeclaration": 13137,
+                                      "referencedDeclaration": 12400,
                                       "src": "77054:3:13",
                                       "typeDescriptions": {
                                         "typeIdentifier": "t_magic_message",
@@ -57286,7 +57286,7 @@
                                 "name": "msg",
                                 "nodeType": "Identifier",
                                 "overloadedDeclarations": [],
-                                "referencedDeclaration": 13137,
+                                "referencedDeclaration": 12400,
                                 "src": "77520:3:13",
                                 "typeDescriptions": {
                                   "typeIdentifier": "t_magic_message",
@@ -57315,7 +57315,7 @@
                                 "name": "msg",
                                 "nodeType": "Identifier",
                                 "overloadedDeclarations": [],
-                                "referencedDeclaration": 13137,
+                                "referencedDeclaration": 12400,
                                 "src": "77531:3:13",
                                 "typeDescriptions": {
                                   "typeIdentifier": "t_magic_message",
@@ -57535,7 +57535,7 @@
                                 "name": "msg",
                                 "nodeType": "Identifier",
                                 "overloadedDeclarations": [],
-                                "referencedDeclaration": 13137,
+                                "referencedDeclaration": 12400,
                                 "src": "77957:3:13",
                                 "typeDescriptions": {
                                   "typeIdentifier": "t_magic_message",
@@ -57564,7 +57564,7 @@
                                 "name": "msg",
                                 "nodeType": "Identifier",
                                 "overloadedDeclarations": [],
-                                "referencedDeclaration": 13137,
+                                "referencedDeclaration": 12400,
                                 "src": "77968:3:13",
                                 "typeDescriptions": {
                                   "typeIdentifier": "t_magic_message",
@@ -57673,7 +57673,7 @@
                                   "name": "msg",
                                   "nodeType": "Identifier",
                                   "overloadedDeclarations": [],
-                                  "referencedDeclaration": 13137,
+                                  "referencedDeclaration": 12400,
                                   "src": "78021:3:13",
                                   "typeDescriptions": {
                                     "typeIdentifier": "t_magic_message",
@@ -58232,7 +58232,7 @@
                                 "name": "msg",
                                 "nodeType": "Identifier",
                                 "overloadedDeclarations": [],
-                                "referencedDeclaration": 13137,
+                                "referencedDeclaration": 12400,
                                 "src": "78779:3:13",
                                 "typeDescriptions": {
                                   "typeIdentifier": "t_magic_message",
@@ -58261,7 +58261,7 @@
                                 "name": "msg",
                                 "nodeType": "Identifier",
                                 "overloadedDeclarations": [],
-                                "referencedDeclaration": 13137,
+                                "referencedDeclaration": 12400,
                                 "src": "78790:3:13",
                                 "typeDescriptions": {
                                   "typeIdentifier": "t_magic_message",
@@ -58772,7 +58772,7 @@
                                 "name": "msg",
                                 "nodeType": "Identifier",
                                 "overloadedDeclarations": [],
-                                "referencedDeclaration": 13137,
+                                "referencedDeclaration": 12400,
                                 "src": "79216:3:13",
                                 "typeDescriptions": {
                                   "typeIdentifier": "t_magic_message",
@@ -58801,7 +58801,7 @@
                                 "name": "msg",
                                 "nodeType": "Identifier",
                                 "overloadedDeclarations": [],
-                                "referencedDeclaration": 13137,
+                                "referencedDeclaration": 12400,
                                 "src": "79227:3:13",
                                 "typeDescriptions": {
                                   "typeIdentifier": "t_magic_message",
@@ -59281,7 +59281,7 @@
                                 "name": "msg",
                                 "nodeType": "Identifier",
                                 "overloadedDeclarations": [],
-                                "referencedDeclaration": 13137,
+                                "referencedDeclaration": 12400,
                                 "src": "79763:3:13",
                                 "typeDescriptions": {
                                   "typeIdentifier": "t_magic_message",
@@ -59310,7 +59310,7 @@
                                 "name": "msg",
                                 "nodeType": "Identifier",
                                 "overloadedDeclarations": [],
-                                "referencedDeclaration": 13137,
+                                "referencedDeclaration": 12400,
                                 "src": "79774:3:13",
                                 "typeDescriptions": {
                                   "typeIdentifier": "t_magic_message",
@@ -59761,7 +59761,7 @@
                                 "name": "msg",
                                 "nodeType": "Identifier",
                                 "overloadedDeclarations": [],
-                                "referencedDeclaration": 13137,
+                                "referencedDeclaration": 12400,
                                 "src": "80142:3:13",
                                 "typeDescriptions": {
                                   "typeIdentifier": "t_magic_message",
@@ -59790,7 +59790,7 @@
                                 "name": "msg",
                                 "nodeType": "Identifier",
                                 "overloadedDeclarations": [],
-                                "referencedDeclaration": 13137,
+                                "referencedDeclaration": 12400,
                                 "src": "80153:3:13",
                                 "typeDescriptions": {
                                   "typeIdentifier": "t_magic_message",
@@ -60241,7 +60241,7 @@
                                 "name": "msg",
                                 "nodeType": "Identifier",
                                 "overloadedDeclarations": [],
-                                "referencedDeclaration": 13137,
+                                "referencedDeclaration": 12400,
                                 "src": "80548:3:13",
                                 "typeDescriptions": {
                                   "typeIdentifier": "t_magic_message",
@@ -60270,7 +60270,7 @@
                                 "name": "msg",
                                 "nodeType": "Identifier",
                                 "overloadedDeclarations": [],
-                                "referencedDeclaration": 13137,
+                                "referencedDeclaration": 12400,
                                 "src": "80559:3:13",
                                 "typeDescriptions": {
                                   "typeIdentifier": "t_magic_message",
@@ -60494,7 +60494,7 @@
                               "name": "msg",
                               "nodeType": "Identifier",
                               "overloadedDeclarations": [],
-                              "referencedDeclaration": 13137,
+                              "referencedDeclaration": 12400,
                               "src": "81433:3:13",
                               "typeDescriptions": {
                                 "typeIdentifier": "t_magic_message",
@@ -60553,7 +60553,7 @@
                                       "name": "msg",
                                       "nodeType": "Identifier",
                                       "overloadedDeclarations": [],
-                                      "referencedDeclaration": 13137,
+                                      "referencedDeclaration": 12400,
                                       "src": "81818:3:13",
                                       "typeDescriptions": {
                                         "typeIdentifier": "t_magic_message",
@@ -60582,7 +60582,7 @@
                                       "name": "msg",
                                       "nodeType": "Identifier",
                                       "overloadedDeclarations": [],
-                                      "referencedDeclaration": 13137,
+                                      "referencedDeclaration": 12400,
                                       "src": "81829:3:13",
                                       "typeDescriptions": {
                                         "typeIdentifier": "t_magic_message",
@@ -60802,7 +60802,7 @@
                                       "name": "msg",
                                       "nodeType": "Identifier",
                                       "overloadedDeclarations": [],
-                                      "referencedDeclaration": 13137,
+                                      "referencedDeclaration": 12400,
                                       "src": "81502:3:13",
                                       "typeDescriptions": {
                                         "typeIdentifier": "t_magic_message",
@@ -60831,7 +60831,7 @@
                                       "name": "msg",
                                       "nodeType": "Identifier",
                                       "overloadedDeclarations": [],
-                                      "referencedDeclaration": 13137,
+                                      "referencedDeclaration": 12400,
                                       "src": "81513:3:13",
                                       "typeDescriptions": {
                                         "typeIdentifier": "t_magic_message",
@@ -60964,7 +60964,7 @@
                                             "name": "msg",
                                             "nodeType": "Identifier",
                                             "overloadedDeclarations": [],
-                                            "referencedDeclaration": 13137,
+                                            "referencedDeclaration": 12400,
                                             "src": "81602:3:13",
                                             "typeDescriptions": {
                                               "typeIdentifier": "t_magic_message",
@@ -60993,7 +60993,7 @@
                                             "name": "msg",
                                             "nodeType": "Identifier",
                                             "overloadedDeclarations": [],
-                                            "referencedDeclaration": 13137,
+                                            "referencedDeclaration": 12400,
                                             "src": "81613:3:13",
                                             "typeDescriptions": {
                                               "typeIdentifier": "t_magic_message",
@@ -61187,7 +61187,7 @@
                                 "name": "msg",
                                 "nodeType": "Identifier",
                                 "overloadedDeclarations": [],
-                                "referencedDeclaration": 13137,
+                                "referencedDeclaration": 12400,
                                 "src": "81062:3:13",
                                 "typeDescriptions": {
                                   "typeIdentifier": "t_magic_message",
@@ -61216,7 +61216,7 @@
                                 "name": "msg",
                                 "nodeType": "Identifier",
                                 "overloadedDeclarations": [],
-                                "referencedDeclaration": 13137,
+                                "referencedDeclaration": 12400,
                                 "src": "81073:3:13",
                                 "typeDescriptions": {
                                   "typeIdentifier": "t_magic_message",
@@ -61325,7 +61325,7 @@
                                   "name": "msg",
                                   "nodeType": "Identifier",
                                   "overloadedDeclarations": [],
-                                  "referencedDeclaration": 13137,
+                                  "referencedDeclaration": 12400,
                                   "src": "81123:3:13",
                                   "typeDescriptions": {
                                     "typeIdentifier": "t_magic_message",
@@ -62319,7 +62319,7 @@
                           "name": "msg",
                           "nodeType": "Identifier",
                           "overloadedDeclarations": [],
-                          "referencedDeclaration": 13137,
+                          "referencedDeclaration": 12400,
                           "src": "82688:3:13",
                           "typeDescriptions": {
                             "typeIdentifier": "t_magic_message",
@@ -62459,7 +62459,7 @@
                           "name": "msg",
                           "nodeType": "Identifier",
                           "overloadedDeclarations": [],
-                          "referencedDeclaration": 13137,
+                          "referencedDeclaration": 12400,
                           "src": "82782:3:13",
                           "typeDescriptions": {
                             "typeIdentifier": "t_magic_message",
@@ -63179,7 +63179,7 @@
                         "name": "msg",
                         "nodeType": "Identifier",
                         "overloadedDeclarations": [],
-                        "referencedDeclaration": 13137,
+                        "referencedDeclaration": 12400,
                         "src": "84081:3:13",
                         "typeDescriptions": {
                           "typeIdentifier": "t_magic_message",
@@ -64326,7 +64326,7 @@
                       "name": "assert",
                       "nodeType": "Identifier",
                       "overloadedDeclarations": [],
-                      "referencedDeclaration": 13126,
+                      "referencedDeclaration": 12389,
                       "src": "85241:6:13",
                       "typeDescriptions": {
                         "typeIdentifier": "t_function_assert_pure$_t_bool_$returns$__$",
@@ -69658,7 +69658,7 @@
                       "name": "assert",
                       "nodeType": "Identifier",
                       "overloadedDeclarations": [],
-                      "referencedDeclaration": 13126,
+                      "referencedDeclaration": 12389,
                       "src": "94404:6:13",
                       "typeDescriptions": {
                         "typeIdentifier": "t_function_assert_pure$_t_bool_$returns$__$",
@@ -72312,7 +72312,7 @@
                       "name": "assert",
                       "nodeType": "Identifier",
                       "overloadedDeclarations": [],
-                      "referencedDeclaration": 13126,
+                      "referencedDeclaration": 12389,
                       "src": "98964:6:13",
                       "typeDescriptions": {
                         "typeIdentifier": "t_function_assert_pure$_t_bool_$returns$__$",
@@ -72591,7 +72591,7 @@
                       "name": "assert",
                       "nodeType": "Identifier",
                       "overloadedDeclarations": [],
-                      "referencedDeclaration": 13126,
+                      "referencedDeclaration": 12389,
                       "src": "99578:6:13",
                       "typeDescriptions": {
                         "typeIdentifier": "t_function_assert_pure$_t_bool_$returns$__$",
@@ -77023,7 +77023,7 @@
                       "name": "assert",
                       "nodeType": "Identifier",
                       "overloadedDeclarations": [],
-                      "referencedDeclaration": 13126,
+                      "referencedDeclaration": 12389,
                       "src": "106690:6:13",
                       "typeDescriptions": {
                         "typeIdentifier": "t_function_assert_pure$_t_bool_$returns$__$",
@@ -79495,7 +79495,7 @@
                       "name": "assert",
                       "nodeType": "Identifier",
                       "overloadedDeclarations": [],
-                      "referencedDeclaration": 13126,
+                      "referencedDeclaration": 12389,
                       "src": "110283:6:13",
                       "typeDescriptions": {
                         "typeIdentifier": "t_function_assert_pure$_t_bool_$returns$__$",
@@ -80871,7 +80871,7 @@
                           "name": "msg",
                           "nodeType": "Identifier",
                           "overloadedDeclarations": [],
-                          "referencedDeclaration": 13137,
+                          "referencedDeclaration": 12400,
                           "src": "111549:3:13",
                           "typeDescriptions": {
                             "typeIdentifier": "t_magic_message",
@@ -83150,7 +83150,7 @@
                             "name": "msg",
                             "nodeType": "Identifier",
                             "overloadedDeclarations": [],
-                            "referencedDeclaration": 13137,
+                            "referencedDeclaration": 12400,
                             "src": "113714:3:13",
                             "typeDescriptions": {
                               "typeIdentifier": "t_magic_message",
@@ -85804,7 +85804,7 @@
                                 "name": "msg",
                                 "nodeType": "Identifier",
                                 "overloadedDeclarations": [],
-                                "referencedDeclaration": 13137,
+                                "referencedDeclaration": 12400,
                                 "src": "117261:3:13",
                                 "typeDescriptions": {
                                   "typeIdentifier": "t_magic_message",
@@ -86055,7 +86055,7 @@
                                   "name": "msg",
                                   "nodeType": "Identifier",
                                   "overloadedDeclarations": [],
-                                  "referencedDeclaration": 13137,
+                                  "referencedDeclaration": 12400,
                                   "src": "116943:3:13",
                                   "typeDescriptions": {
                                     "typeIdentifier": "t_magic_message",
@@ -87042,7 +87042,7 @@
                             "name": "msg",
                             "nodeType": "Identifier",
                             "overloadedDeclarations": [],
-                            "referencedDeclaration": 13137,
+                            "referencedDeclaration": 12400,
                             "src": "118115:3:13",
                             "typeDescriptions": {
                               "typeIdentifier": "t_magic_message",
@@ -87136,7 +87136,7 @@
                           "name": "msg",
                           "nodeType": "Identifier",
                           "overloadedDeclarations": [],
-                          "referencedDeclaration": 13137,
+                          "referencedDeclaration": 12400,
                           "src": "118178:3:13",
                           "typeDescriptions": {
                             "typeIdentifier": "t_magic_message",
@@ -89924,7 +89924,7 @@
                               "name": "msg",
                               "nodeType": "Identifier",
                               "overloadedDeclarations": [],
-                              "referencedDeclaration": 13137,
+                              "referencedDeclaration": 12400,
                               "src": "1237:3:13",
                               "typeDescriptions": {
                                 "typeIdentifier": "t_magic_message",
@@ -90927,10 +90927,10 @@
                       "name": "revert",
                       "nodeType": "Identifier",
                       "overloadedDeclarations": [
-                        13142,
-                        13143
+                        12405,
+                        12406
                       ],
-                      "referencedDeclaration": 13142,
+                      "referencedDeclaration": 12405,
                       "src": "2080:6:13",
                       "typeDescriptions": {
                         "typeIdentifier": "t_function_revert_pure$__$returns$__$",
@@ -96701,7 +96701,7 @@
                               "name": "msg",
                               "nodeType": "Identifier",
                               "overloadedDeclarations": [],
-                              "referencedDeclaration": 13137,
+                              "referencedDeclaration": 12400,
                               "src": "18412:3:13",
                               "typeDescriptions": {
                                 "typeIdentifier": "t_magic_message",
@@ -96769,7 +96769,7 @@
                               "name": "msg",
                               "nodeType": "Identifier",
                               "overloadedDeclarations": [],
-                              "referencedDeclaration": 13137,
+                              "referencedDeclaration": 12400,
                               "src": "18444:3:13",
                               "typeDescriptions": {
                                 "typeIdentifier": "t_magic_message",
@@ -96841,10 +96841,10 @@
                       "name": "require",
                       "nodeType": "Identifier",
                       "overloadedDeclarations": [
-                        13140,
-                        13141
+                        12403,
+                        12404
                       ],
-                      "referencedDeclaration": 13141,
+                      "referencedDeclaration": 12404,
                       "src": "18404:7:13",
                       "typeDescriptions": {
                         "typeIdentifier": "t_function_require_pure$_t_bool_$_t_string_memory_ptr_$returns$__$",
@@ -97122,7 +97122,7 @@
                           "name": "msg",
                           "nodeType": "Identifier",
                           "overloadedDeclarations": [],
-                          "referencedDeclaration": 13137,
+                          "referencedDeclaration": 12400,
                           "src": "18890:3:13",
                           "typeDescriptions": {
                             "typeIdentifier": "t_magic_message",
@@ -97192,7 +97192,7 @@
                                   "name": "msg",
                                   "nodeType": "Identifier",
                                   "overloadedDeclarations": [],
-                                  "referencedDeclaration": 13137,
+                                  "referencedDeclaration": 12400,
                                   "src": "19041:3:13",
                                   "typeDescriptions": {
                                     "typeIdentifier": "t_magic_message",
@@ -97258,10 +97258,10 @@
                             "name": "require",
                             "nodeType": "Identifier",
                             "overloadedDeclarations": [
-                              13140,
-                              13141
+                              12403,
+                              12404
                             ],
-                            "referencedDeclaration": 13141,
+                            "referencedDeclaration": 12404,
                             "src": "19023:7:13",
                             "typeDescriptions": {
                               "typeIdentifier": "t_function_require_pure$_t_bool_$_t_string_memory_ptr_$returns$__$",
@@ -97464,7 +97464,7 @@
                           "name": "msg",
                           "nodeType": "Identifier",
                           "overloadedDeclarations": [],
-                          "referencedDeclaration": 13137,
+                          "referencedDeclaration": 12400,
                           "src": "19341:3:13",
                           "typeDescriptions": {
                             "typeIdentifier": "t_magic_message",
@@ -97534,7 +97534,7 @@
                                   "name": "msg",
                                   "nodeType": "Identifier",
                                   "overloadedDeclarations": [],
-                                  "referencedDeclaration": 13137,
+                                  "referencedDeclaration": 12400,
                                   "src": "19584:3:13",
                                   "typeDescriptions": {
                                     "typeIdentifier": "t_magic_message",
@@ -97600,10 +97600,10 @@
                             "name": "require",
                             "nodeType": "Identifier",
                             "overloadedDeclarations": [
-                              13140,
-                              13141
+                              12403,
+                              12404
                             ],
-                            "referencedDeclaration": 13141,
+                            "referencedDeclaration": 12404,
                             "src": "19559:7:13",
                             "typeDescriptions": {
                               "typeIdentifier": "t_function_require_pure$_t_bool_$_t_string_memory_ptr_$returns$__$",
@@ -97655,7 +97655,7 @@
                                 "name": "msg",
                                 "nodeType": "Identifier",
                                 "overloadedDeclarations": [],
-                                "referencedDeclaration": 13137,
+                                "referencedDeclaration": 12400,
                                 "src": "19386:3:13",
                                 "typeDescriptions": {
                                   "typeIdentifier": "t_magic_message",
@@ -97684,7 +97684,7 @@
                                 "name": "msg",
                                 "nodeType": "Identifier",
                                 "overloadedDeclarations": [],
-                                "referencedDeclaration": 13137,
+                                "referencedDeclaration": 12400,
                                 "src": "19397:3:13",
                                 "typeDescriptions": {
                                   "typeIdentifier": "t_magic_message",
@@ -97893,7 +97893,7 @@
                         "name": "msg",
                         "nodeType": "Identifier",
                         "overloadedDeclarations": [],
-                        "referencedDeclaration": 13137,
+                        "referencedDeclaration": 12400,
                         "src": "19863:3:13",
                         "typeDescriptions": {
                           "typeIdentifier": "t_magic_message",
@@ -98365,7 +98365,7 @@
                         "name": "msg",
                         "nodeType": "Identifier",
                         "overloadedDeclarations": [],
-                        "referencedDeclaration": 13137,
+                        "referencedDeclaration": 12400,
                         "src": "20353:3:13",
                         "typeDescriptions": {
                           "typeIdentifier": "t_magic_message",
@@ -99751,7 +99751,7 @@
                           "name": "msg",
                           "nodeType": "Identifier",
                           "overloadedDeclarations": [],
-                          "referencedDeclaration": 13137,
+                          "referencedDeclaration": 12400,
                           "src": "21861:3:13",
                           "typeDescriptions": {
                             "typeIdentifier": "t_magic_message",
@@ -99821,7 +99821,7 @@
                                   "name": "msg",
                                   "nodeType": "Identifier",
                                   "overloadedDeclarations": [],
-                                  "referencedDeclaration": 13137,
+                                  "referencedDeclaration": 12400,
                                   "src": "22016:3:13",
                                   "typeDescriptions": {
                                     "typeIdentifier": "t_magic_message",
@@ -99887,10 +99887,10 @@
                             "name": "require",
                             "nodeType": "Identifier",
                             "overloadedDeclarations": [
-                              13140,
-                              13141
+                              12403,
+                              12404
                             ],
-                            "referencedDeclaration": 13141,
+                            "referencedDeclaration": 12404,
                             "src": "21996:7:13",
                             "typeDescriptions": {
                               "typeIdentifier": "t_function_require_pure$_t_bool_$_t_string_memory_ptr_$returns$__$",
@@ -100077,7 +100077,7 @@
                         "name": "msg",
                         "nodeType": "Identifier",
                         "overloadedDeclarations": [],
-                        "referencedDeclaration": 13137,
+                        "referencedDeclaration": 12400,
                         "src": "22300:3:13",
                         "typeDescriptions": {
                           "typeIdentifier": "t_magic_message",
@@ -100549,7 +100549,7 @@
                         "name": "msg",
                         "nodeType": "Identifier",
                         "overloadedDeclarations": [],
-                        "referencedDeclaration": 13137,
+                        "referencedDeclaration": 12400,
                         "src": "22805:3:13",
                         "typeDescriptions": {
                           "typeIdentifier": "t_magic_message",
@@ -101362,7 +101362,7 @@
                       "name": "block",
                       "nodeType": "Identifier",
                       "overloadedDeclarations": [],
-                      "referencedDeclaration": 13127,
+                      "referencedDeclaration": 12390,
                       "src": "23775:5:13",
                       "typeDescriptions": {
                         "typeIdentifier": "t_magic_block",
@@ -108318,7 +108318,7 @@
                         "name": "msg",
                         "nodeType": "Identifier",
                         "overloadedDeclarations": [],
-                        "referencedDeclaration": 13137,
+                        "referencedDeclaration": 12400,
                         "src": "32493:3:13",
                         "typeDescriptions": {
                           "typeIdentifier": "t_magic_message",
@@ -108824,7 +108824,7 @@
                         "name": "msg",
                         "nodeType": "Identifier",
                         "overloadedDeclarations": [],
-                        "referencedDeclaration": 13137,
+                        "referencedDeclaration": 12400,
                         "src": "33321:3:13",
                         "typeDescriptions": {
                           "typeIdentifier": "t_magic_message",
@@ -109153,7 +109153,7 @@
                           "name": "msg",
                           "nodeType": "Identifier",
                           "overloadedDeclarations": [],
-                          "referencedDeclaration": 13137,
+                          "referencedDeclaration": 12400,
                           "src": "33700:3:13",
                           "typeDescriptions": {
                             "typeIdentifier": "t_magic_message",
@@ -109370,7 +109370,7 @@
                         "name": "msg",
                         "nodeType": "Identifier",
                         "overloadedDeclarations": [],
-                        "referencedDeclaration": 13137,
+                        "referencedDeclaration": 12400,
                         "src": "34115:3:13",
                         "typeDescriptions": {
                           "typeIdentifier": "t_magic_message",
@@ -109958,7 +109958,7 @@
                         "name": "msg",
                         "nodeType": "Identifier",
                         "overloadedDeclarations": [],
-                        "referencedDeclaration": 13137,
+                        "referencedDeclaration": 12400,
                         "src": "35142:3:13",
                         "typeDescriptions": {
                           "typeIdentifier": "t_magic_message",
@@ -110600,10 +110600,10 @@
                       "name": "require",
                       "nodeType": "Identifier",
                       "overloadedDeclarations": [
-                        13140,
-                        13141
+                        12403,
+                        12404
                       ],
-                      "referencedDeclaration": 13140,
+                      "referencedDeclaration": 12403,
                       "src": "36072:7:13",
                       "typeDescriptions": {
                         "typeIdentifier": "t_function_require_pure$_t_bool_$returns$__$",
@@ -111619,10 +111619,10 @@
                       "name": "require",
                       "nodeType": "Identifier",
                       "overloadedDeclarations": [
-                        13140,
-                        13141
+                        12403,
+                        12404
                       ],
-                      "referencedDeclaration": 13140,
+                      "referencedDeclaration": 12403,
                       "src": "37261:7:13",
                       "typeDescriptions": {
                         "typeIdentifier": "t_function_require_pure$_t_bool_$returns$__$",
@@ -111902,10 +111902,10 @@
                       "name": "require",
                       "nodeType": "Identifier",
                       "overloadedDeclarations": [
-                        13140,
-                        13141
+                        12403,
+                        12404
                       ],
-                      "referencedDeclaration": 13140,
+                      "referencedDeclaration": 12403,
                       "src": "37513:7:13",
                       "typeDescriptions": {
                         "typeIdentifier": "t_function_require_pure$_t_bool_$returns$__$",
@@ -112659,10 +112659,10 @@
                       "name": "require",
                       "nodeType": "Identifier",
                       "overloadedDeclarations": [
-                        13140,
-                        13141
+                        12403,
+                        12404
                       ],
-                      "referencedDeclaration": 13140,
+                      "referencedDeclaration": 12403,
                       "src": "38557:7:13",
                       "typeDescriptions": {
                         "typeIdentifier": "t_function_require_pure$_t_bool_$returns$__$",
@@ -112942,10 +112942,10 @@
                       "name": "require",
                       "nodeType": "Identifier",
                       "overloadedDeclarations": [
-                        13140,
-                        13141
+                        12403,
+                        12404
                       ],
-                      "referencedDeclaration": 13140,
+                      "referencedDeclaration": 12403,
                       "src": "38809:7:13",
                       "typeDescriptions": {
                         "typeIdentifier": "t_function_require_pure$_t_bool_$returns$__$",
@@ -113124,7 +113124,7 @@
                         "name": "msg",
                         "nodeType": "Identifier",
                         "overloadedDeclarations": [],
-                        "referencedDeclaration": 13137,
+                        "referencedDeclaration": 12400,
                         "src": "39393:3:13",
                         "typeDescriptions": {
                           "typeIdentifier": "t_magic_message",
@@ -114634,7 +114634,7 @@
                         "name": "msg",
                         "nodeType": "Identifier",
                         "overloadedDeclarations": [],
-                        "referencedDeclaration": 13137,
+                        "referencedDeclaration": 12400,
                         "src": "41102:3:13",
                         "typeDescriptions": {
                           "typeIdentifier": "t_magic_message",
@@ -115280,7 +115280,7 @@
                         "name": "msg",
                         "nodeType": "Identifier",
                         "overloadedDeclarations": [],
-                        "referencedDeclaration": 13137,
+                        "referencedDeclaration": 12400,
                         "src": "42732:3:13",
                         "typeDescriptions": {
                           "typeIdentifier": "t_magic_message",
@@ -116545,7 +116545,7 @@
                       "name": "assert",
                       "nodeType": "Identifier",
                       "overloadedDeclarations": [],
-                      "referencedDeclaration": 13126,
+                      "referencedDeclaration": 12389,
                       "src": "44489:6:13",
                       "typeDescriptions": {
                         "typeIdentifier": "t_function_assert_pure$_t_bool_$returns$__$",
@@ -117378,7 +117378,7 @@
                         "name": "msg",
                         "nodeType": "Identifier",
                         "overloadedDeclarations": [],
-                        "referencedDeclaration": 13137,
+                        "referencedDeclaration": 12400,
                         "src": "45862:3:13",
                         "typeDescriptions": {
                           "typeIdentifier": "t_magic_message",
@@ -117935,7 +117935,7 @@
                         "name": "msg",
                         "nodeType": "Identifier",
                         "overloadedDeclarations": [],
-                        "referencedDeclaration": 13137,
+                        "referencedDeclaration": 12400,
                         "src": "46712:3:13",
                         "typeDescriptions": {
                           "typeIdentifier": "t_magic_message",
@@ -118463,7 +118463,7 @@
                         "name": "msg",
                         "nodeType": "Identifier",
                         "overloadedDeclarations": [],
-                        "referencedDeclaration": 13137,
+                        "referencedDeclaration": 12400,
                         "src": "47695:3:13",
                         "typeDescriptions": {
                           "typeIdentifier": "t_magic_message",
@@ -120146,7 +120146,7 @@
                         "name": "msg",
                         "nodeType": "Identifier",
                         "overloadedDeclarations": [],
-                        "referencedDeclaration": 13137,
+                        "referencedDeclaration": 12400,
                         "src": "49612:3:13",
                         "typeDescriptions": {
                           "typeIdentifier": "t_magic_message",
@@ -121393,7 +121393,7 @@
                                 "name": "msg",
                                 "nodeType": "Identifier",
                                 "overloadedDeclarations": [],
-                                "referencedDeclaration": 13137,
+                                "referencedDeclaration": 12400,
                                 "src": "51491:3:13",
                                 "typeDescriptions": {
                                   "typeIdentifier": "t_magic_message",
@@ -121422,7 +121422,7 @@
                                 "name": "msg",
                                 "nodeType": "Identifier",
                                 "overloadedDeclarations": [],
-                                "referencedDeclaration": 13137,
+                                "referencedDeclaration": 12400,
                                 "src": "51502:3:13",
                                 "typeDescriptions": {
                                   "typeIdentifier": "t_magic_message",
@@ -121730,7 +121730,7 @@
                           "name": "msg",
                           "nodeType": "Identifier",
                           "overloadedDeclarations": [],
-                          "referencedDeclaration": 13137,
+                          "referencedDeclaration": 12400,
                           "src": "51706:3:13",
                           "typeDescriptions": {
                             "typeIdentifier": "t_magic_message",
@@ -121966,7 +121966,7 @@
                                 "name": "msg",
                                 "nodeType": "Identifier",
                                 "overloadedDeclarations": [],
-                                "referencedDeclaration": 13137,
+                                "referencedDeclaration": 12400,
                                 "src": "52107:3:13",
                                 "typeDescriptions": {
                                   "typeIdentifier": "t_magic_message",
@@ -121995,7 +121995,7 @@
                                 "name": "msg",
                                 "nodeType": "Identifier",
                                 "overloadedDeclarations": [],
-                                "referencedDeclaration": 13137,
+                                "referencedDeclaration": 12400,
                                 "src": "52118:3:13",
                                 "typeDescriptions": {
                                   "typeIdentifier": "t_magic_message",
@@ -122231,7 +122231,7 @@
                                 "name": "msg",
                                 "nodeType": "Identifier",
                                 "overloadedDeclarations": [],
-                                "referencedDeclaration": 13137,
+                                "referencedDeclaration": 12400,
                                 "src": "52456:3:13",
                                 "typeDescriptions": {
                                   "typeIdentifier": "t_magic_message",
@@ -122260,7 +122260,7 @@
                                 "name": "msg",
                                 "nodeType": "Identifier",
                                 "overloadedDeclarations": [],
-                                "referencedDeclaration": 13137,
+                                "referencedDeclaration": 12400,
                                 "src": "52467:3:13",
                                 "typeDescriptions": {
                                   "typeIdentifier": "t_magic_message",
@@ -122369,7 +122369,7 @@
                                   "name": "msg",
                                   "nodeType": "Identifier",
                                   "overloadedDeclarations": [],
-                                  "referencedDeclaration": 13137,
+                                  "referencedDeclaration": 12400,
                                   "src": "52520:3:13",
                                   "typeDescriptions": {
                                     "typeIdentifier": "t_magic_message",
@@ -122946,7 +122946,7 @@
                                 "name": "msg",
                                 "nodeType": "Identifier",
                                 "overloadedDeclarations": [],
-                                "referencedDeclaration": 13137,
+                                "referencedDeclaration": 12400,
                                 "src": "53004:3:13",
                                 "typeDescriptions": {
                                   "typeIdentifier": "t_magic_message",
@@ -122975,7 +122975,7 @@
                                 "name": "msg",
                                 "nodeType": "Identifier",
                                 "overloadedDeclarations": [],
-                                "referencedDeclaration": 13137,
+                                "referencedDeclaration": 12400,
                                 "src": "53015:3:13",
                                 "typeDescriptions": {
                                   "typeIdentifier": "t_magic_message",
@@ -123421,7 +123421,7 @@
                                 "name": "msg",
                                 "nodeType": "Identifier",
                                 "overloadedDeclarations": [],
-                                "referencedDeclaration": 13137,
+                                "referencedDeclaration": 12400,
                                 "src": "53328:3:13",
                                 "typeDescriptions": {
                                   "typeIdentifier": "t_magic_message",
@@ -123450,7 +123450,7 @@
                                 "name": "msg",
                                 "nodeType": "Identifier",
                                 "overloadedDeclarations": [],
-                                "referencedDeclaration": 13137,
+                                "referencedDeclaration": 12400,
                                 "src": "53339:3:13",
                                 "typeDescriptions": {
                                   "typeIdentifier": "t_magic_message",
@@ -123847,7 +123847,7 @@
                                 "name": "msg",
                                 "nodeType": "Identifier",
                                 "overloadedDeclarations": [],
-                                "referencedDeclaration": 13137,
+                                "referencedDeclaration": 12400,
                                 "src": "53611:3:13",
                                 "typeDescriptions": {
                                   "typeIdentifier": "t_magic_message",
@@ -123876,7 +123876,7 @@
                                 "name": "msg",
                                 "nodeType": "Identifier",
                                 "overloadedDeclarations": [],
-                                "referencedDeclaration": 13137,
+                                "referencedDeclaration": 12400,
                                 "src": "53622:3:13",
                                 "typeDescriptions": {
                                   "typeIdentifier": "t_magic_message",
@@ -124322,7 +124322,7 @@
                                 "name": "msg",
                                 "nodeType": "Identifier",
                                 "overloadedDeclarations": [],
-                                "referencedDeclaration": 13137,
+                                "referencedDeclaration": 12400,
                                 "src": "54061:3:13",
                                 "typeDescriptions": {
                                   "typeIdentifier": "t_magic_message",
@@ -124351,7 +124351,7 @@
                                 "name": "msg",
                                 "nodeType": "Identifier",
                                 "overloadedDeclarations": [],
-                                "referencedDeclaration": 13137,
+                                "referencedDeclaration": 12400,
                                 "src": "54072:3:13",
                                 "typeDescriptions": {
                                   "typeIdentifier": "t_magic_message",
@@ -124846,7 +124846,7 @@
                                 "name": "msg",
                                 "nodeType": "Identifier",
                                 "overloadedDeclarations": [],
-                                "referencedDeclaration": 13137,
+                                "referencedDeclaration": 12400,
                                 "src": "54474:3:13",
                                 "typeDescriptions": {
                                   "typeIdentifier": "t_magic_message",
@@ -124875,7 +124875,7 @@
                                 "name": "msg",
                                 "nodeType": "Identifier",
                                 "overloadedDeclarations": [],
-                                "referencedDeclaration": 13137,
+                                "referencedDeclaration": 12400,
                                 "src": "54485:3:13",
                                 "typeDescriptions": {
                                   "typeIdentifier": "t_magic_message",
@@ -125326,7 +125326,7 @@
                                 "name": "msg",
                                 "nodeType": "Identifier",
                                 "overloadedDeclarations": [],
-                                "referencedDeclaration": 13137,
+                                "referencedDeclaration": 12400,
                                 "src": "54958:3:13",
                                 "typeDescriptions": {
                                   "typeIdentifier": "t_magic_message",
@@ -125355,7 +125355,7 @@
                                 "name": "msg",
                                 "nodeType": "Identifier",
                                 "overloadedDeclarations": [],
-                                "referencedDeclaration": 13137,
+                                "referencedDeclaration": 12400,
                                 "src": "54969:3:13",
                                 "typeDescriptions": {
                                   "typeIdentifier": "t_magic_message",
@@ -125835,7 +125835,7 @@
                                 "name": "msg",
                                 "nodeType": "Identifier",
                                 "overloadedDeclarations": [],
-                                "referencedDeclaration": 13137,
+                                "referencedDeclaration": 12400,
                                 "src": "55401:3:13",
                                 "typeDescriptions": {
                                   "typeIdentifier": "t_magic_message",
@@ -125864,7 +125864,7 @@
                                 "name": "msg",
                                 "nodeType": "Identifier",
                                 "overloadedDeclarations": [],
-                                "referencedDeclaration": 13137,
+                                "referencedDeclaration": 12400,
                                 "src": "55412:3:13",
                                 "typeDescriptions": {
                                   "typeIdentifier": "t_magic_message",
@@ -126315,7 +126315,7 @@
                                 "name": "msg",
                                 "nodeType": "Identifier",
                                 "overloadedDeclarations": [],
-                                "referencedDeclaration": 13137,
+                                "referencedDeclaration": 12400,
                                 "src": "55765:3:13",
                                 "typeDescriptions": {
                                   "typeIdentifier": "t_magic_message",
@@ -126344,7 +126344,7 @@
                                 "name": "msg",
                                 "nodeType": "Identifier",
                                 "overloadedDeclarations": [],
-                                "referencedDeclaration": 13137,
+                                "referencedDeclaration": 12400,
                                 "src": "55776:3:13",
                                 "typeDescriptions": {
                                   "typeIdentifier": "t_magic_message",
@@ -126568,7 +126568,7 @@
                               "name": "msg",
                               "nodeType": "Identifier",
                               "overloadedDeclarations": [],
-                              "referencedDeclaration": 13137,
+                              "referencedDeclaration": 12400,
                               "src": "56620:3:13",
                               "typeDescriptions": {
                                 "typeIdentifier": "t_magic_message",
@@ -126627,7 +126627,7 @@
                                       "name": "msg",
                                       "nodeType": "Identifier",
                                       "overloadedDeclarations": [],
-                                      "referencedDeclaration": 13137,
+                                      "referencedDeclaration": 12400,
                                       "src": "57003:3:13",
                                       "typeDescriptions": {
                                         "typeIdentifier": "t_magic_message",
@@ -126656,7 +126656,7 @@
                                       "name": "msg",
                                       "nodeType": "Identifier",
                                       "overloadedDeclarations": [],
-                                      "referencedDeclaration": 13137,
+                                      "referencedDeclaration": 12400,
                                       "src": "57014:3:13",
                                       "typeDescriptions": {
                                         "typeIdentifier": "t_magic_message",
@@ -126876,7 +126876,7 @@
                                       "name": "msg",
                                       "nodeType": "Identifier",
                                       "overloadedDeclarations": [],
-                                      "referencedDeclaration": 13137,
+                                      "referencedDeclaration": 12400,
                                       "src": "56689:3:13",
                                       "typeDescriptions": {
                                         "typeIdentifier": "t_magic_message",
@@ -126905,7 +126905,7 @@
                                       "name": "msg",
                                       "nodeType": "Identifier",
                                       "overloadedDeclarations": [],
-                                      "referencedDeclaration": 13137,
+                                      "referencedDeclaration": 12400,
                                       "src": "56700:3:13",
                                       "typeDescriptions": {
                                         "typeIdentifier": "t_magic_message",
@@ -127038,7 +127038,7 @@
                                             "name": "msg",
                                             "nodeType": "Identifier",
                                             "overloadedDeclarations": [],
-                                            "referencedDeclaration": 13137,
+                                            "referencedDeclaration": 12400,
                                             "src": "56788:3:13",
                                             "typeDescriptions": {
                                               "typeIdentifier": "t_magic_message",
@@ -127067,7 +127067,7 @@
                                             "name": "msg",
                                             "nodeType": "Identifier",
                                             "overloadedDeclarations": [],
-                                            "referencedDeclaration": 13137,
+                                            "referencedDeclaration": 12400,
                                             "src": "56799:3:13",
                                             "typeDescriptions": {
                                               "typeIdentifier": "t_magic_message",
@@ -127261,7 +127261,7 @@
                                 "name": "msg",
                                 "nodeType": "Identifier",
                                 "overloadedDeclarations": [],
-                                "referencedDeclaration": 13137,
+                                "referencedDeclaration": 12400,
                                 "src": "56273:3:13",
                                 "typeDescriptions": {
                                   "typeIdentifier": "t_magic_message",
@@ -127290,7 +127290,7 @@
                                 "name": "msg",
                                 "nodeType": "Identifier",
                                 "overloadedDeclarations": [],
-                                "referencedDeclaration": 13137,
+                                "referencedDeclaration": 12400,
                                 "src": "56284:3:13",
                                 "typeDescriptions": {
                                   "typeIdentifier": "t_magic_message",
@@ -127399,7 +127399,7 @@
                                   "name": "msg",
                                   "nodeType": "Identifier",
                                   "overloadedDeclarations": [],
-                                  "referencedDeclaration": 13137,
+                                  "referencedDeclaration": 12400,
                                   "src": "56334:3:13",
                                   "typeDescriptions": {
                                     "typeIdentifier": "t_magic_message",
@@ -128364,7 +128364,7 @@
                           "name": "msg",
                           "nodeType": "Identifier",
                           "overloadedDeclarations": [],
-                          "referencedDeclaration": 13137,
+                          "referencedDeclaration": 12400,
                           "src": "57833:3:13",
                           "typeDescriptions": {
                             "typeIdentifier": "t_magic_message",
@@ -129025,7 +129025,7 @@
                         "name": "msg",
                         "nodeType": "Identifier",
                         "overloadedDeclarations": [],
-                        "referencedDeclaration": 13137,
+                        "referencedDeclaration": 12400,
                         "src": "58744:3:13",
                         "typeDescriptions": {
                           "typeIdentifier": "t_magic_message",
@@ -129710,7 +129710,7 @@
                           "name": "msg",
                           "nodeType": "Identifier",
                           "overloadedDeclarations": [],
-                          "referencedDeclaration": 13137,
+                          "referencedDeclaration": 12400,
                           "src": "59655:3:13",
                           "typeDescriptions": {
                             "typeIdentifier": "t_magic_message",
@@ -129988,7 +129988,7 @@
                             "name": "msg",
                             "nodeType": "Identifier",
                             "overloadedDeclarations": [],
-                            "referencedDeclaration": 13137,
+                            "referencedDeclaration": 12400,
                             "src": "60126:3:13",
                             "typeDescriptions": {
                               "typeIdentifier": "t_magic_message",
@@ -134818,7 +134818,7 @@
                                 "name": "msg",
                                 "nodeType": "Identifier",
                                 "overloadedDeclarations": [],
-                                "referencedDeclaration": 13137,
+                                "referencedDeclaration": 12400,
                                 "src": "66125:3:13",
                                 "typeDescriptions": {
                                   "typeIdentifier": "t_magic_message",
@@ -135085,7 +135085,7 @@
                                   "name": "msg",
                                   "nodeType": "Identifier",
                                   "overloadedDeclarations": [],
-                                  "referencedDeclaration": 13137,
+                                  "referencedDeclaration": 12400,
                                   "src": "65784:3:13",
                                   "typeDescriptions": {
                                     "typeIdentifier": "t_magic_message",
@@ -136066,7 +136066,7 @@
                           "name": "msg",
                           "nodeType": "Identifier",
                           "overloadedDeclarations": [],
-                          "referencedDeclaration": 13137,
+                          "referencedDeclaration": 12400,
                           "src": "67001:3:13",
                           "typeDescriptions": {
                             "typeIdentifier": "t_magic_message",
@@ -137702,7 +137702,7 @@
                             "name": "assert",
                             "nodeType": "Identifier",
                             "overloadedDeclarations": [],
-                            "referencedDeclaration": 13126,
+                            "referencedDeclaration": 12389,
                             "src": "69175:6:13",
                             "typeDescriptions": {
                               "typeIdentifier": "t_function_assert_pure$_t_bool_$returns$__$",
@@ -138059,7 +138059,7 @@
                             "name": "assert",
                             "nodeType": "Identifier",
                             "overloadedDeclarations": [],
-                            "referencedDeclaration": 13126,
+                            "referencedDeclaration": 12389,
                             "src": "68799:6:13",
                             "typeDescriptions": {
                               "typeIdentifier": "t_function_assert_pure$_t_bool_$returns$__$",
@@ -143083,7 +143083,7 @@
                                 "name": "msg",
                                 "nodeType": "Identifier",
                                 "overloadedDeclarations": [],
-                                "referencedDeclaration": 13137,
+                                "referencedDeclaration": 12400,
                                 "src": "75664:3:13",
                                 "typeDescriptions": {
                                   "typeIdentifier": "t_magic_message",
@@ -143112,7 +143112,7 @@
                                 "name": "msg",
                                 "nodeType": "Identifier",
                                 "overloadedDeclarations": [],
-                                "referencedDeclaration": 13137,
+                                "referencedDeclaration": 12400,
                                 "src": "75675:3:13",
                                 "typeDescriptions": {
                                   "typeIdentifier": "t_magic_message",
@@ -143457,7 +143457,7 @@
                           "name": "msg",
                           "nodeType": "Identifier",
                           "overloadedDeclarations": [],
-                          "referencedDeclaration": 13137,
+                          "referencedDeclaration": 12400,
                           "src": "75938:3:13",
                           "typeDescriptions": {
                             "typeIdentifier": "t_magic_message",
@@ -143916,7 +143916,7 @@
                                 "name": "msg",
                                 "nodeType": "Identifier",
                                 "overloadedDeclarations": [],
-                                "referencedDeclaration": 13137,
+                                "referencedDeclaration": 12400,
                                 "src": "76336:3:13",
                                 "typeDescriptions": {
                                   "typeIdentifier": "t_magic_message",
@@ -143945,7 +143945,7 @@
                                 "name": "msg",
                                 "nodeType": "Identifier",
                                 "overloadedDeclarations": [],
-                                "referencedDeclaration": 13137,
+                                "referencedDeclaration": 12400,
                                 "src": "76347:3:13",
                                 "typeDescriptions": {
                                   "typeIdentifier": "t_magic_message",
@@ -144391,7 +144391,7 @@
                                 "name": "msg",
                                 "nodeType": "Identifier",
                                 "overloadedDeclarations": [],
-                                "referencedDeclaration": 13137,
+                                "referencedDeclaration": 12400,
                                 "src": "76678:3:13",
                                 "typeDescriptions": {
                                   "typeIdentifier": "t_magic_message",
@@ -144420,7 +144420,7 @@
                                 "name": "msg",
                                 "nodeType": "Identifier",
                                 "overloadedDeclarations": [],
-                                "referencedDeclaration": 13137,
+                                "referencedDeclaration": 12400,
                                 "src": "76689:3:13",
                                 "typeDescriptions": {
                                   "typeIdentifier": "t_magic_message",
@@ -144821,7 +144821,7 @@
                                       "name": "msg",
                                       "nodeType": "Identifier",
                                       "overloadedDeclarations": [],
-                                      "referencedDeclaration": 13137,
+                                      "referencedDeclaration": 12400,
                                       "src": "77054:3:13",
                                       "typeDescriptions": {
                                         "typeIdentifier": "t_magic_message",
@@ -145218,7 +145218,7 @@
                                 "name": "msg",
                                 "nodeType": "Identifier",
                                 "overloadedDeclarations": [],
-                                "referencedDeclaration": 13137,
+                                "referencedDeclaration": 12400,
                                 "src": "77520:3:13",
                                 "typeDescriptions": {
                                   "typeIdentifier": "t_magic_message",
@@ -145247,7 +145247,7 @@
                                 "name": "msg",
                                 "nodeType": "Identifier",
                                 "overloadedDeclarations": [],
-                                "referencedDeclaration": 13137,
+                                "referencedDeclaration": 12400,
                                 "src": "77531:3:13",
                                 "typeDescriptions": {
                                   "typeIdentifier": "t_magic_message",
@@ -145467,7 +145467,7 @@
                                 "name": "msg",
                                 "nodeType": "Identifier",
                                 "overloadedDeclarations": [],
-                                "referencedDeclaration": 13137,
+                                "referencedDeclaration": 12400,
                                 "src": "77957:3:13",
                                 "typeDescriptions": {
                                   "typeIdentifier": "t_magic_message",
@@ -145496,7 +145496,7 @@
                                 "name": "msg",
                                 "nodeType": "Identifier",
                                 "overloadedDeclarations": [],
-                                "referencedDeclaration": 13137,
+                                "referencedDeclaration": 12400,
                                 "src": "77968:3:13",
                                 "typeDescriptions": {
                                   "typeIdentifier": "t_magic_message",
@@ -145605,7 +145605,7 @@
                                   "name": "msg",
                                   "nodeType": "Identifier",
                                   "overloadedDeclarations": [],
-                                  "referencedDeclaration": 13137,
+                                  "referencedDeclaration": 12400,
                                   "src": "78021:3:13",
                                   "typeDescriptions": {
                                     "typeIdentifier": "t_magic_message",
@@ -146164,7 +146164,7 @@
                                 "name": "msg",
                                 "nodeType": "Identifier",
                                 "overloadedDeclarations": [],
-                                "referencedDeclaration": 13137,
+                                "referencedDeclaration": 12400,
                                 "src": "78779:3:13",
                                 "typeDescriptions": {
                                   "typeIdentifier": "t_magic_message",
@@ -146193,7 +146193,7 @@
                                 "name": "msg",
                                 "nodeType": "Identifier",
                                 "overloadedDeclarations": [],
-                                "referencedDeclaration": 13137,
+                                "referencedDeclaration": 12400,
                                 "src": "78790:3:13",
                                 "typeDescriptions": {
                                   "typeIdentifier": "t_magic_message",
@@ -146704,7 +146704,7 @@
                                 "name": "msg",
                                 "nodeType": "Identifier",
                                 "overloadedDeclarations": [],
-                                "referencedDeclaration": 13137,
+                                "referencedDeclaration": 12400,
                                 "src": "79216:3:13",
                                 "typeDescriptions": {
                                   "typeIdentifier": "t_magic_message",
@@ -146733,7 +146733,7 @@
                                 "name": "msg",
                                 "nodeType": "Identifier",
                                 "overloadedDeclarations": [],
-                                "referencedDeclaration": 13137,
+                                "referencedDeclaration": 12400,
                                 "src": "79227:3:13",
                                 "typeDescriptions": {
                                   "typeIdentifier": "t_magic_message",
@@ -147213,7 +147213,7 @@
                                 "name": "msg",
                                 "nodeType": "Identifier",
                                 "overloadedDeclarations": [],
-                                "referencedDeclaration": 13137,
+                                "referencedDeclaration": 12400,
                                 "src": "79763:3:13",
                                 "typeDescriptions": {
                                   "typeIdentifier": "t_magic_message",
@@ -147242,7 +147242,7 @@
                                 "name": "msg",
                                 "nodeType": "Identifier",
                                 "overloadedDeclarations": [],
-                                "referencedDeclaration": 13137,
+                                "referencedDeclaration": 12400,
                                 "src": "79774:3:13",
                                 "typeDescriptions": {
                                   "typeIdentifier": "t_magic_message",
@@ -147693,7 +147693,7 @@
                                 "name": "msg",
                                 "nodeType": "Identifier",
                                 "overloadedDeclarations": [],
-                                "referencedDeclaration": 13137,
+                                "referencedDeclaration": 12400,
                                 "src": "80142:3:13",
                                 "typeDescriptions": {
                                   "typeIdentifier": "t_magic_message",
@@ -147722,7 +147722,7 @@
                                 "name": "msg",
                                 "nodeType": "Identifier",
                                 "overloadedDeclarations": [],
-                                "referencedDeclaration": 13137,
+                                "referencedDeclaration": 12400,
                                 "src": "80153:3:13",
                                 "typeDescriptions": {
                                   "typeIdentifier": "t_magic_message",
@@ -148173,7 +148173,7 @@
                                 "name": "msg",
                                 "nodeType": "Identifier",
                                 "overloadedDeclarations": [],
-                                "referencedDeclaration": 13137,
+                                "referencedDeclaration": 12400,
                                 "src": "80548:3:13",
                                 "typeDescriptions": {
                                   "typeIdentifier": "t_magic_message",
@@ -148202,7 +148202,7 @@
                                 "name": "msg",
                                 "nodeType": "Identifier",
                                 "overloadedDeclarations": [],
-                                "referencedDeclaration": 13137,
+                                "referencedDeclaration": 12400,
                                 "src": "80559:3:13",
                                 "typeDescriptions": {
                                   "typeIdentifier": "t_magic_message",
@@ -148426,7 +148426,7 @@
                               "name": "msg",
                               "nodeType": "Identifier",
                               "overloadedDeclarations": [],
-                              "referencedDeclaration": 13137,
+                              "referencedDeclaration": 12400,
                               "src": "81433:3:13",
                               "typeDescriptions": {
                                 "typeIdentifier": "t_magic_message",
@@ -148485,7 +148485,7 @@
                                       "name": "msg",
                                       "nodeType": "Identifier",
                                       "overloadedDeclarations": [],
-                                      "referencedDeclaration": 13137,
+                                      "referencedDeclaration": 12400,
                                       "src": "81818:3:13",
                                       "typeDescriptions": {
                                         "typeIdentifier": "t_magic_message",
@@ -148514,7 +148514,7 @@
                                       "name": "msg",
                                       "nodeType": "Identifier",
                                       "overloadedDeclarations": [],
-                                      "referencedDeclaration": 13137,
+                                      "referencedDeclaration": 12400,
                                       "src": "81829:3:13",
                                       "typeDescriptions": {
                                         "typeIdentifier": "t_magic_message",
@@ -148734,7 +148734,7 @@
                                       "name": "msg",
                                       "nodeType": "Identifier",
                                       "overloadedDeclarations": [],
-                                      "referencedDeclaration": 13137,
+                                      "referencedDeclaration": 12400,
                                       "src": "81502:3:13",
                                       "typeDescriptions": {
                                         "typeIdentifier": "t_magic_message",
@@ -148763,7 +148763,7 @@
                                       "name": "msg",
                                       "nodeType": "Identifier",
                                       "overloadedDeclarations": [],
-                                      "referencedDeclaration": 13137,
+                                      "referencedDeclaration": 12400,
                                       "src": "81513:3:13",
                                       "typeDescriptions": {
                                         "typeIdentifier": "t_magic_message",
@@ -148896,7 +148896,7 @@
                                             "name": "msg",
                                             "nodeType": "Identifier",
                                             "overloadedDeclarations": [],
-                                            "referencedDeclaration": 13137,
+                                            "referencedDeclaration": 12400,
                                             "src": "81602:3:13",
                                             "typeDescriptions": {
                                               "typeIdentifier": "t_magic_message",
@@ -148925,7 +148925,7 @@
                                             "name": "msg",
                                             "nodeType": "Identifier",
                                             "overloadedDeclarations": [],
-                                            "referencedDeclaration": 13137,
+                                            "referencedDeclaration": 12400,
                                             "src": "81613:3:13",
                                             "typeDescriptions": {
                                               "typeIdentifier": "t_magic_message",
@@ -149119,7 +149119,7 @@
                                 "name": "msg",
                                 "nodeType": "Identifier",
                                 "overloadedDeclarations": [],
-                                "referencedDeclaration": 13137,
+                                "referencedDeclaration": 12400,
                                 "src": "81062:3:13",
                                 "typeDescriptions": {
                                   "typeIdentifier": "t_magic_message",
@@ -149148,7 +149148,7 @@
                                 "name": "msg",
                                 "nodeType": "Identifier",
                                 "overloadedDeclarations": [],
-                                "referencedDeclaration": 13137,
+                                "referencedDeclaration": 12400,
                                 "src": "81073:3:13",
                                 "typeDescriptions": {
                                   "typeIdentifier": "t_magic_message",
@@ -149257,7 +149257,7 @@
                                   "name": "msg",
                                   "nodeType": "Identifier",
                                   "overloadedDeclarations": [],
-                                  "referencedDeclaration": 13137,
+                                  "referencedDeclaration": 12400,
                                   "src": "81123:3:13",
                                   "typeDescriptions": {
                                     "typeIdentifier": "t_magic_message",
@@ -150251,7 +150251,7 @@
                           "name": "msg",
                           "nodeType": "Identifier",
                           "overloadedDeclarations": [],
-                          "referencedDeclaration": 13137,
+                          "referencedDeclaration": 12400,
                           "src": "82688:3:13",
                           "typeDescriptions": {
                             "typeIdentifier": "t_magic_message",
@@ -150391,7 +150391,7 @@
                           "name": "msg",
                           "nodeType": "Identifier",
                           "overloadedDeclarations": [],
-                          "referencedDeclaration": 13137,
+                          "referencedDeclaration": 12400,
                           "src": "82782:3:13",
                           "typeDescriptions": {
                             "typeIdentifier": "t_magic_message",
@@ -151111,7 +151111,7 @@
                         "name": "msg",
                         "nodeType": "Identifier",
                         "overloadedDeclarations": [],
-                        "referencedDeclaration": 13137,
+                        "referencedDeclaration": 12400,
                         "src": "84081:3:13",
                         "typeDescriptions": {
                           "typeIdentifier": "t_magic_message",
@@ -152258,7 +152258,7 @@
                       "name": "assert",
                       "nodeType": "Identifier",
                       "overloadedDeclarations": [],
-                      "referencedDeclaration": 13126,
+                      "referencedDeclaration": 12389,
                       "src": "85241:6:13",
                       "typeDescriptions": {
                         "typeIdentifier": "t_function_assert_pure$_t_bool_$returns$__$",
@@ -157590,7 +157590,7 @@
                       "name": "assert",
                       "nodeType": "Identifier",
                       "overloadedDeclarations": [],
-                      "referencedDeclaration": 13126,
+                      "referencedDeclaration": 12389,
                       "src": "94404:6:13",
                       "typeDescriptions": {
                         "typeIdentifier": "t_function_assert_pure$_t_bool_$returns$__$",
@@ -160244,7 +160244,7 @@
                       "name": "assert",
                       "nodeType": "Identifier",
                       "overloadedDeclarations": [],
-                      "referencedDeclaration": 13126,
+                      "referencedDeclaration": 12389,
                       "src": "98964:6:13",
                       "typeDescriptions": {
                         "typeIdentifier": "t_function_assert_pure$_t_bool_$returns$__$",
@@ -160523,7 +160523,7 @@
                       "name": "assert",
                       "nodeType": "Identifier",
                       "overloadedDeclarations": [],
-                      "referencedDeclaration": 13126,
+                      "referencedDeclaration": 12389,
                       "src": "99578:6:13",
                       "typeDescriptions": {
                         "typeIdentifier": "t_function_assert_pure$_t_bool_$returns$__$",
@@ -164955,7 +164955,7 @@
                       "name": "assert",
                       "nodeType": "Identifier",
                       "overloadedDeclarations": [],
-                      "referencedDeclaration": 13126,
+                      "referencedDeclaration": 12389,
                       "src": "106690:6:13",
                       "typeDescriptions": {
                         "typeIdentifier": "t_function_assert_pure$_t_bool_$returns$__$",
@@ -167427,7 +167427,7 @@
                       "name": "assert",
                       "nodeType": "Identifier",
                       "overloadedDeclarations": [],
-                      "referencedDeclaration": 13126,
+                      "referencedDeclaration": 12389,
                       "src": "110283:6:13",
                       "typeDescriptions": {
                         "typeIdentifier": "t_function_assert_pure$_t_bool_$returns$__$",
@@ -168803,7 +168803,7 @@
                           "name": "msg",
                           "nodeType": "Identifier",
                           "overloadedDeclarations": [],
-                          "referencedDeclaration": 13137,
+                          "referencedDeclaration": 12400,
                           "src": "111549:3:13",
                           "typeDescriptions": {
                             "typeIdentifier": "t_magic_message",
@@ -171082,7 +171082,7 @@
                             "name": "msg",
                             "nodeType": "Identifier",
                             "overloadedDeclarations": [],
-                            "referencedDeclaration": 13137,
+                            "referencedDeclaration": 12400,
                             "src": "113714:3:13",
                             "typeDescriptions": {
                               "typeIdentifier": "t_magic_message",
@@ -173736,7 +173736,7 @@
                                 "name": "msg",
                                 "nodeType": "Identifier",
                                 "overloadedDeclarations": [],
-                                "referencedDeclaration": 13137,
+                                "referencedDeclaration": 12400,
                                 "src": "117261:3:13",
                                 "typeDescriptions": {
                                   "typeIdentifier": "t_magic_message",
@@ -173987,7 +173987,7 @@
                                   "name": "msg",
                                   "nodeType": "Identifier",
                                   "overloadedDeclarations": [],
-                                  "referencedDeclaration": 13137,
+                                  "referencedDeclaration": 12400,
                                   "src": "116943:3:13",
                                   "typeDescriptions": {
                                     "typeIdentifier": "t_magic_message",
@@ -174974,7 +174974,7 @@
                             "name": "msg",
                             "nodeType": "Identifier",
                             "overloadedDeclarations": [],
-                            "referencedDeclaration": 13137,
+                            "referencedDeclaration": 12400,
                             "src": "118115:3:13",
                             "typeDescriptions": {
                               "typeIdentifier": "t_magic_message",
@@ -175068,7 +175068,7 @@
                           "name": "msg",
                           "nodeType": "Identifier",
                           "overloadedDeclarations": [],
-                          "referencedDeclaration": 13137,
+                          "referencedDeclaration": 12400,
                           "src": "118178:3:13",
                           "typeDescriptions": {
                             "typeIdentifier": "t_magic_message",
@@ -177395,2194 +177395,9 @@
     "name": "solc",
     "version": "0.4.24+commit.e67f0147.Emscripten.clang"
   },
-  "networks": {
-    "1": {
-      "events": {
-        "0xbdae50de16d265f0e96b065423a95285d520881f57a10a8f87c860cc69a69fe6": {
-          "anonymous": false,
-          "inputs": [
-            {
-              "indexed": false,
-              "name": "wethAddress",
-              "type": "address"
-            }
-          ],
-          "name": "WETHAddressSet",
-          "type": "event"
-        },
-        "0xb0a258c58bd721bcb64542ee0e4e4c843ae58242f908c0681ad82d40d688f1fa": {
-          "anonymous": false,
-          "inputs": [
-            {
-              "indexed": false,
-              "name": "Liquidator",
-              "type": "address"
-            }
-          ],
-          "name": "LiquidatorAdded",
-          "type": "event"
-        },
-        "0x06091797105e9997e06a57873c81a60a419050caf1d0ffedacc53ffc767f84f5": {
-          "anonymous": false,
-          "inputs": [
-            {
-              "indexed": false,
-              "name": "Liquidator",
-              "type": "address"
-            }
-          ],
-          "name": "LiquidatorRemoved",
-          "type": "event"
-        },
-        "0x4ea5606ff36959d6c1a24f693661d800a98dd80c0fb8469a665d2ec7e8313c21": {
-          "anonymous": false,
-          "inputs": [
-            {
-              "indexed": false,
-              "name": "account",
-              "type": "address"
-            },
-            {
-              "indexed": false,
-              "name": "asset",
-              "type": "address"
-            },
-            {
-              "indexed": false,
-              "name": "amount",
-              "type": "uint256"
-            },
-            {
-              "indexed": false,
-              "name": "startingBalance",
-              "type": "uint256"
-            },
-            {
-              "indexed": false,
-              "name": "newBalance",
-              "type": "uint256"
-            }
-          ],
-          "name": "SupplyReceived",
-          "type": "event"
-        },
-        "0xa4317c2dd8ca95b5d74e51fdd145f7beb968acdba1579f140fdf7113789f1681": {
-          "anonymous": false,
-          "inputs": [
-            {
-              "indexed": false,
-              "name": "account",
-              "type": "address"
-            },
-            {
-              "indexed": false,
-              "name": "asset",
-              "type": "address"
-            },
-            {
-              "indexed": false,
-              "name": "amount",
-              "type": "uint256"
-            },
-            {
-              "indexed": false,
-              "name": "startingBalance",
-              "type": "uint256"
-            },
-            {
-              "indexed": false,
-              "name": "newBalance",
-              "type": "uint256"
-            }
-          ],
-          "name": "SupplyOrgFeeAsAdmin",
-          "type": "event"
-        },
-        "0x56559a17e3aa8ea4b05036eaf31aeaf9fb71fc1b8865b6389647639940bed030": {
-          "anonymous": false,
-          "inputs": [
-            {
-              "indexed": false,
-              "name": "account",
-              "type": "address"
-            },
-            {
-              "indexed": false,
-              "name": "asset",
-              "type": "address"
-            },
-            {
-              "indexed": false,
-              "name": "amount",
-              "type": "uint256"
-            },
-            {
-              "indexed": false,
-              "name": "startingBalance",
-              "type": "uint256"
-            },
-            {
-              "indexed": false,
-              "name": "newBalance",
-              "type": "uint256"
-            }
-          ],
-          "name": "SupplyWithdrawn",
-          "type": "event"
-        },
-        "0x6b69190ebbb96f162b04dc222ef96416f9dca9a415b6dd183c79424501113e18": {
-          "anonymous": false,
-          "inputs": [
-            {
-              "indexed": false,
-              "name": "account",
-              "type": "address"
-            },
-            {
-              "indexed": false,
-              "name": "asset",
-              "type": "address"
-            },
-            {
-              "indexed": false,
-              "name": "amount",
-              "type": "uint256"
-            },
-            {
-              "indexed": false,
-              "name": "startingBalance",
-              "type": "uint256"
-            },
-            {
-              "indexed": false,
-              "name": "borrowAmountWithFee",
-              "type": "uint256"
-            },
-            {
-              "indexed": false,
-              "name": "newBalance",
-              "type": "uint256"
-            }
-          ],
-          "name": "BorrowTaken",
-          "type": "event"
-        },
-        "0x550e7e464126359c6adc43831f011682856b177df6c49c0af6675dd2a063649d": {
-          "anonymous": false,
-          "inputs": [
-            {
-              "indexed": false,
-              "name": "account",
-              "type": "address"
-            },
-            {
-              "indexed": false,
-              "name": "asset",
-              "type": "address"
-            },
-            {
-              "indexed": false,
-              "name": "amount",
-              "type": "uint256"
-            },
-            {
-              "indexed": false,
-              "name": "startingBalance",
-              "type": "uint256"
-            },
-            {
-              "indexed": false,
-              "name": "newBalance",
-              "type": "uint256"
-            }
-          ],
-          "name": "BorrowRepaid",
-          "type": "event"
-        },
-        "0x0938b1e79e1fd5816573487e5bd6a1e1329ec26f94f401a7b49d4b71d479657a": {
-          "anonymous": false,
-          "inputs": [
-            {
-              "indexed": false,
-              "name": "targetAccount",
-              "type": "address"
-            },
-            {
-              "indexed": false,
-              "name": "assetBorrow",
-              "type": "address"
-            },
-            {
-              "indexed": false,
-              "name": "borrowBalanceBefore",
-              "type": "uint256"
-            },
-            {
-              "indexed": false,
-              "name": "borrowBalanceAccumulated",
-              "type": "uint256"
-            },
-            {
-              "indexed": false,
-              "name": "amountRepaid",
-              "type": "uint256"
-            },
-            {
-              "indexed": false,
-              "name": "borrowBalanceAfter",
-              "type": "uint256"
-            },
-            {
-              "indexed": false,
-              "name": "liquidator",
-              "type": "address"
-            },
-            {
-              "indexed": false,
-              "name": "assetCollateral",
-              "type": "address"
-            },
-            {
-              "indexed": false,
-              "name": "collateralBalanceBefore",
-              "type": "uint256"
-            },
-            {
-              "indexed": false,
-              "name": "collateralBalanceAccumulated",
-              "type": "uint256"
-            },
-            {
-              "indexed": false,
-              "name": "amountSeized",
-              "type": "uint256"
-            },
-            {
-              "indexed": false,
-              "name": "collateralBalanceAfter",
-              "type": "uint256"
-            }
-          ],
-          "name": "BorrowLiquidated",
-          "type": "event"
-        },
-        "0xca4f2f25d0898edd99413412fb94012f9e54ec8142f9b093e7720646a95b16a9": {
-          "anonymous": false,
-          "inputs": [
-            {
-              "indexed": false,
-              "name": "oldPendingAdmin",
-              "type": "address"
-            },
-            {
-              "indexed": false,
-              "name": "newPendingAdmin",
-              "type": "address"
-            }
-          ],
-          "name": "NewPendingAdmin",
-          "type": "event"
-        },
-        "0xf9ffabca9c8276e99321725bcb43fb076a6c66a54b7f21c4e8146d8519b417dc": {
-          "anonymous": false,
-          "inputs": [
-            {
-              "indexed": false,
-              "name": "oldAdmin",
-              "type": "address"
-            },
-            {
-              "indexed": false,
-              "name": "newAdmin",
-              "type": "address"
-            }
-          ],
-          "name": "NewAdmin",
-          "type": "event"
-        },
-        "0x08763b8c90c5db415d7b7f0e18ec87eda82e24e52e2ea8135d44e17db46d85bb": {
-          "anonymous": false,
-          "inputs": [
-            {
-              "indexed": false,
-              "name": "oldOracle",
-              "type": "address"
-            },
-            {
-              "indexed": false,
-              "name": "newOracle",
-              "type": "address"
-            }
-          ],
-          "name": "NewOracle",
-          "type": "event"
-        },
-        "0xb7a6a26f7de915e2ae44a232d6e630a10f686ae27227d2544238ade533117b7a": {
-          "anonymous": false,
-          "inputs": [
-            {
-              "indexed": false,
-              "name": "asset",
-              "type": "address"
-            },
-            {
-              "indexed": false,
-              "name": "interestRateModel",
-              "type": "address"
-            }
-          ],
-          "name": "SupportedMarket",
-          "type": "event"
-        },
-        "0x313fab01de4dd08d832ebc6b143db4c6b94f295a806444665fc1a44a7b4dc524": {
-          "anonymous": false,
-          "inputs": [
-            {
-              "indexed": false,
-              "name": "oldCollateralRatioMantissa",
-              "type": "uint256"
-            },
-            {
-              "indexed": false,
-              "name": "newCollateralRatioMantissa",
-              "type": "uint256"
-            },
-            {
-              "indexed": false,
-              "name": "oldLiquidationDiscountMantissa",
-              "type": "uint256"
-            },
-            {
-              "indexed": false,
-              "name": "newLiquidationDiscountMantissa",
-              "type": "uint256"
-            },
-            {
-              "indexed": false,
-              "name": "NewMinimumCollateralRatioMantissa",
-              "type": "uint256"
-            },
-            {
-              "indexed": false,
-              "name": "newMaximumLiquidationDiscountMantissa",
-              "type": "uint256"
-            }
-          ],
-          "name": "NewRiskParameters",
-          "type": "event"
-        },
-        "0xddf0479a07b0178bbfb5faf3e59335c0824cba499a638f0a4c9909596721ae9c": {
-          "anonymous": false,
-          "inputs": [
-            {
-              "indexed": false,
-              "name": "oldOriginationFeeMantissa",
-              "type": "uint256"
-            },
-            {
-              "indexed": false,
-              "name": "newOriginationFeeMantissa",
-              "type": "uint256"
-            }
-          ],
-          "name": "NewOriginationFee",
-          "type": "event"
-        },
-        "0xd3993418771a1083a564315767fe24b893cd870e40b00ed1866f7aee2847426d": {
-          "anonymous": false,
-          "inputs": [
-            {
-              "indexed": false,
-              "name": "asset",
-              "type": "address"
-            },
-            {
-              "indexed": false,
-              "name": "interestRateModel",
-              "type": "address"
-            }
-          ],
-          "name": "SetMarketInterestRateModel",
-          "type": "event"
-        },
-        "0xcb9f0cda23d6b563fc8e14d8fdada71d2ab7dadccc2e26dc353bf20ea8c5b852": {
-          "anonymous": false,
-          "inputs": [
-            {
-              "indexed": false,
-              "name": "asset",
-              "type": "address"
-            },
-            {
-              "indexed": false,
-              "name": "equityAvailableBefore",
-              "type": "uint256"
-            },
-            {
-              "indexed": false,
-              "name": "amount",
-              "type": "uint256"
-            },
-            {
-              "indexed": false,
-              "name": "owner",
-              "type": "address"
-            }
-          ],
-          "name": "EquityWithdrawn",
-          "type": "event"
-        },
-        "0xe2de4d3f16716b96488257bbb951590474ed394a5e6e31a67989f89ecaced919": {
-          "anonymous": false,
-          "inputs": [
-            {
-              "indexed": false,
-              "name": "asset",
-              "type": "address"
-            }
-          ],
-          "name": "SuspendedMarket",
-          "type": "event"
-        },
-        "0x3c70af01296aef045b2f5c9d3c30b05d4428fd257145b9c7fcd76418e65b5980": {
-          "anonymous": false,
-          "inputs": [
-            {
-              "indexed": false,
-              "name": "newState",
-              "type": "bool"
-            }
-          ],
-          "name": "SetPaused",
-          "type": "event"
-        },
-        "0x6ef188d34b8fac4126790bd81059831348a92504fa4f99a97c9958a1749c63bc": {
-          "anonymous": false,
-          "inputs": [
-            {
-              "indexed": false,
-              "name": "KYCAdmin",
-              "type": "address"
-            }
-          ],
-          "name": "KYCAdminAdded",
-          "type": "event"
-        },
-        "0xe989c3ea74e8447b86355ca10e7b910a5ea9931330517c33e3002727f5e95ee8": {
-          "anonymous": false,
-          "inputs": [
-            {
-              "indexed": false,
-              "name": "KYCAdmin",
-              "type": "address"
-            }
-          ],
-          "name": "KYCAdminRemoved",
-          "type": "event"
-        },
-        "0x2bc7c524d54b7e4ba19f3775f868cebd51c78a33d0e165251903ffea1bbc9c94": {
-          "anonymous": false,
-          "inputs": [
-            {
-              "indexed": false,
-              "name": "KYCCustomer",
-              "type": "address"
-            }
-          ],
-          "name": "KYCCustomerAdded",
-          "type": "event"
-        },
-        "0x76f108f936ee06decdda4e076aa4f3e754ed34002412f2561fec4a13eb447f0f": {
-          "anonymous": false,
-          "inputs": [
-            {
-              "indexed": false,
-              "name": "KYCCustomer",
-              "type": "address"
-            }
-          ],
-          "name": "KYCCustomerRemoved",
-          "type": "event"
-        },
-        "0x45b96fe442630264581b197e84bbada861235052c5a1aadfff9ea4e40a969aa0": {
-          "anonymous": false,
-          "inputs": [
-            {
-              "indexed": false,
-              "name": "error",
-              "type": "uint256"
-            },
-            {
-              "indexed": false,
-              "name": "info",
-              "type": "uint256"
-            },
-            {
-              "indexed": false,
-              "name": "detail",
-              "type": "uint256"
-            }
-          ],
-          "name": "Failure",
-          "type": "event"
-        }
-      },
-      "links": {},
-      "address": "0x397c315d64D74d82A731d656f9C4D586D200F90A",
-      "transactionHash": "0xa541599a6e619a5ef170a675d15da097fc75b243da99b5d868a77898689548fa"
-    },
-    "3": {
-      "events": {
-        "0xbdae50de16d265f0e96b065423a95285d520881f57a10a8f87c860cc69a69fe6": {
-          "anonymous": false,
-          "inputs": [
-            {
-              "indexed": false,
-              "name": "wethAddress",
-              "type": "address"
-            }
-          ],
-          "name": "WETHAddressSet",
-          "type": "event"
-        },
-        "0xb0a258c58bd721bcb64542ee0e4e4c843ae58242f908c0681ad82d40d688f1fa": {
-          "anonymous": false,
-          "inputs": [
-            {
-              "indexed": false,
-              "name": "Liquidator",
-              "type": "address"
-            }
-          ],
-          "name": "LiquidatorAdded",
-          "type": "event"
-        },
-        "0x06091797105e9997e06a57873c81a60a419050caf1d0ffedacc53ffc767f84f5": {
-          "anonymous": false,
-          "inputs": [
-            {
-              "indexed": false,
-              "name": "Liquidator",
-              "type": "address"
-            }
-          ],
-          "name": "LiquidatorRemoved",
-          "type": "event"
-        },
-        "0x4ea5606ff36959d6c1a24f693661d800a98dd80c0fb8469a665d2ec7e8313c21": {
-          "anonymous": false,
-          "inputs": [
-            {
-              "indexed": false,
-              "name": "account",
-              "type": "address"
-            },
-            {
-              "indexed": false,
-              "name": "asset",
-              "type": "address"
-            },
-            {
-              "indexed": false,
-              "name": "amount",
-              "type": "uint256"
-            },
-            {
-              "indexed": false,
-              "name": "startingBalance",
-              "type": "uint256"
-            },
-            {
-              "indexed": false,
-              "name": "newBalance",
-              "type": "uint256"
-            }
-          ],
-          "name": "SupplyReceived",
-          "type": "event"
-        },
-        "0x56559a17e3aa8ea4b05036eaf31aeaf9fb71fc1b8865b6389647639940bed030": {
-          "anonymous": false,
-          "inputs": [
-            {
-              "indexed": false,
-              "name": "account",
-              "type": "address"
-            },
-            {
-              "indexed": false,
-              "name": "asset",
-              "type": "address"
-            },
-            {
-              "indexed": false,
-              "name": "amount",
-              "type": "uint256"
-            },
-            {
-              "indexed": false,
-              "name": "startingBalance",
-              "type": "uint256"
-            },
-            {
-              "indexed": false,
-              "name": "newBalance",
-              "type": "uint256"
-            }
-          ],
-          "name": "SupplyWithdrawn",
-          "type": "event"
-        },
-        "0x6b69190ebbb96f162b04dc222ef96416f9dca9a415b6dd183c79424501113e18": {
-          "anonymous": false,
-          "inputs": [
-            {
-              "indexed": false,
-              "name": "account",
-              "type": "address"
-            },
-            {
-              "indexed": false,
-              "name": "asset",
-              "type": "address"
-            },
-            {
-              "indexed": false,
-              "name": "amount",
-              "type": "uint256"
-            },
-            {
-              "indexed": false,
-              "name": "startingBalance",
-              "type": "uint256"
-            },
-            {
-              "indexed": false,
-              "name": "borrowAmountWithFee",
-              "type": "uint256"
-            },
-            {
-              "indexed": false,
-              "name": "newBalance",
-              "type": "uint256"
-            }
-          ],
-          "name": "BorrowTaken",
-          "type": "event"
-        },
-        "0x550e7e464126359c6adc43831f011682856b177df6c49c0af6675dd2a063649d": {
-          "anonymous": false,
-          "inputs": [
-            {
-              "indexed": false,
-              "name": "account",
-              "type": "address"
-            },
-            {
-              "indexed": false,
-              "name": "asset",
-              "type": "address"
-            },
-            {
-              "indexed": false,
-              "name": "amount",
-              "type": "uint256"
-            },
-            {
-              "indexed": false,
-              "name": "startingBalance",
-              "type": "uint256"
-            },
-            {
-              "indexed": false,
-              "name": "newBalance",
-              "type": "uint256"
-            }
-          ],
-          "name": "BorrowRepaid",
-          "type": "event"
-        },
-        "0x0938b1e79e1fd5816573487e5bd6a1e1329ec26f94f401a7b49d4b71d479657a": {
-          "anonymous": false,
-          "inputs": [
-            {
-              "indexed": false,
-              "name": "targetAccount",
-              "type": "address"
-            },
-            {
-              "indexed": false,
-              "name": "assetBorrow",
-              "type": "address"
-            },
-            {
-              "indexed": false,
-              "name": "borrowBalanceBefore",
-              "type": "uint256"
-            },
-            {
-              "indexed": false,
-              "name": "borrowBalanceAccumulated",
-              "type": "uint256"
-            },
-            {
-              "indexed": false,
-              "name": "amountRepaid",
-              "type": "uint256"
-            },
-            {
-              "indexed": false,
-              "name": "borrowBalanceAfter",
-              "type": "uint256"
-            },
-            {
-              "indexed": false,
-              "name": "liquidator",
-              "type": "address"
-            },
-            {
-              "indexed": false,
-              "name": "assetCollateral",
-              "type": "address"
-            },
-            {
-              "indexed": false,
-              "name": "collateralBalanceBefore",
-              "type": "uint256"
-            },
-            {
-              "indexed": false,
-              "name": "collateralBalanceAccumulated",
-              "type": "uint256"
-            },
-            {
-              "indexed": false,
-              "name": "amountSeized",
-              "type": "uint256"
-            },
-            {
-              "indexed": false,
-              "name": "collateralBalanceAfter",
-              "type": "uint256"
-            }
-          ],
-          "name": "BorrowLiquidated",
-          "type": "event"
-        },
-        "0xca4f2f25d0898edd99413412fb94012f9e54ec8142f9b093e7720646a95b16a9": {
-          "anonymous": false,
-          "inputs": [
-            {
-              "indexed": false,
-              "name": "oldPendingAdmin",
-              "type": "address"
-            },
-            {
-              "indexed": false,
-              "name": "newPendingAdmin",
-              "type": "address"
-            }
-          ],
-          "name": "NewPendingAdmin",
-          "type": "event"
-        },
-        "0xf9ffabca9c8276e99321725bcb43fb076a6c66a54b7f21c4e8146d8519b417dc": {
-          "anonymous": false,
-          "inputs": [
-            {
-              "indexed": false,
-              "name": "oldAdmin",
-              "type": "address"
-            },
-            {
-              "indexed": false,
-              "name": "newAdmin",
-              "type": "address"
-            }
-          ],
-          "name": "NewAdmin",
-          "type": "event"
-        },
-        "0x08763b8c90c5db415d7b7f0e18ec87eda82e24e52e2ea8135d44e17db46d85bb": {
-          "anonymous": false,
-          "inputs": [
-            {
-              "indexed": false,
-              "name": "oldOracle",
-              "type": "address"
-            },
-            {
-              "indexed": false,
-              "name": "newOracle",
-              "type": "address"
-            }
-          ],
-          "name": "NewOracle",
-          "type": "event"
-        },
-        "0xb7a6a26f7de915e2ae44a232d6e630a10f686ae27227d2544238ade533117b7a": {
-          "anonymous": false,
-          "inputs": [
-            {
-              "indexed": false,
-              "name": "asset",
-              "type": "address"
-            },
-            {
-              "indexed": false,
-              "name": "interestRateModel",
-              "type": "address"
-            }
-          ],
-          "name": "SupportedMarket",
-          "type": "event"
-        },
-        "0x1f77882929f3fe7461ce3dc42e93ec44215d80313ef2e688d3716e3f29b6552f": {
-          "anonymous": false,
-          "inputs": [
-            {
-              "indexed": false,
-              "name": "oldCollateralRatioMantissa",
-              "type": "uint256"
-            },
-            {
-              "indexed": false,
-              "name": "newCollateralRatioMantissa",
-              "type": "uint256"
-            },
-            {
-              "indexed": false,
-              "name": "oldLiquidationDiscountMantissa",
-              "type": "uint256"
-            },
-            {
-              "indexed": false,
-              "name": "newLiquidationDiscountMantissa",
-              "type": "uint256"
-            }
-          ],
-          "name": "NewRiskParameters",
-          "type": "event"
-        },
-        "0xddf0479a07b0178bbfb5faf3e59335c0824cba499a638f0a4c9909596721ae9c": {
-          "anonymous": false,
-          "inputs": [
-            {
-              "indexed": false,
-              "name": "oldOriginationFeeMantissa",
-              "type": "uint256"
-            },
-            {
-              "indexed": false,
-              "name": "newOriginationFeeMantissa",
-              "type": "uint256"
-            }
-          ],
-          "name": "NewOriginationFee",
-          "type": "event"
-        },
-        "0xd3993418771a1083a564315767fe24b893cd870e40b00ed1866f7aee2847426d": {
-          "anonymous": false,
-          "inputs": [
-            {
-              "indexed": false,
-              "name": "asset",
-              "type": "address"
-            },
-            {
-              "indexed": false,
-              "name": "interestRateModel",
-              "type": "address"
-            }
-          ],
-          "name": "SetMarketInterestRateModel",
-          "type": "event"
-        },
-        "0xcb9f0cda23d6b563fc8e14d8fdada71d2ab7dadccc2e26dc353bf20ea8c5b852": {
-          "anonymous": false,
-          "inputs": [
-            {
-              "indexed": false,
-              "name": "asset",
-              "type": "address"
-            },
-            {
-              "indexed": false,
-              "name": "equityAvailableBefore",
-              "type": "uint256"
-            },
-            {
-              "indexed": false,
-              "name": "amount",
-              "type": "uint256"
-            },
-            {
-              "indexed": false,
-              "name": "owner",
-              "type": "address"
-            }
-          ],
-          "name": "EquityWithdrawn",
-          "type": "event"
-        },
-        "0xe2de4d3f16716b96488257bbb951590474ed394a5e6e31a67989f89ecaced919": {
-          "anonymous": false,
-          "inputs": [
-            {
-              "indexed": false,
-              "name": "asset",
-              "type": "address"
-            }
-          ],
-          "name": "SuspendedMarket",
-          "type": "event"
-        },
-        "0x3c70af01296aef045b2f5c9d3c30b05d4428fd257145b9c7fcd76418e65b5980": {
-          "anonymous": false,
-          "inputs": [
-            {
-              "indexed": false,
-              "name": "newState",
-              "type": "bool"
-            }
-          ],
-          "name": "SetPaused",
-          "type": "event"
-        },
-        "0x6ef188d34b8fac4126790bd81059831348a92504fa4f99a97c9958a1749c63bc": {
-          "anonymous": false,
-          "inputs": [
-            {
-              "indexed": false,
-              "name": "KYCAdmin",
-              "type": "address"
-            }
-          ],
-          "name": "KYCAdminAdded",
-          "type": "event"
-        },
-        "0xe989c3ea74e8447b86355ca10e7b910a5ea9931330517c33e3002727f5e95ee8": {
-          "anonymous": false,
-          "inputs": [
-            {
-              "indexed": false,
-              "name": "KYCAdmin",
-              "type": "address"
-            }
-          ],
-          "name": "KYCAdminRemoved",
-          "type": "event"
-        },
-        "0x2bc7c524d54b7e4ba19f3775f868cebd51c78a33d0e165251903ffea1bbc9c94": {
-          "anonymous": false,
-          "inputs": [
-            {
-              "indexed": false,
-              "name": "KYCCustomer",
-              "type": "address"
-            }
-          ],
-          "name": "KYCCustomerAdded",
-          "type": "event"
-        },
-        "0x76f108f936ee06decdda4e076aa4f3e754ed34002412f2561fec4a13eb447f0f": {
-          "anonymous": false,
-          "inputs": [
-            {
-              "indexed": false,
-              "name": "KYCCustomer",
-              "type": "address"
-            }
-          ],
-          "name": "KYCCustomerRemoved",
-          "type": "event"
-        },
-        "0x45b96fe442630264581b197e84bbada861235052c5a1aadfff9ea4e40a969aa0": {
-          "anonymous": false,
-          "inputs": [
-            {
-              "indexed": false,
-              "name": "error",
-              "type": "uint256"
-            },
-            {
-              "indexed": false,
-              "name": "info",
-              "type": "uint256"
-            },
-            {
-              "indexed": false,
-              "name": "detail",
-              "type": "uint256"
-            }
-          ],
-          "name": "Failure",
-          "type": "event"
-        },
-        "0xa4317c2dd8ca95b5d74e51fdd145f7beb968acdba1579f140fdf7113789f1681": {
-          "anonymous": false,
-          "inputs": [
-            {
-              "indexed": false,
-              "name": "account",
-              "type": "address"
-            },
-            {
-              "indexed": false,
-              "name": "asset",
-              "type": "address"
-            },
-            {
-              "indexed": false,
-              "name": "amount",
-              "type": "uint256"
-            },
-            {
-              "indexed": false,
-              "name": "startingBalance",
-              "type": "uint256"
-            },
-            {
-              "indexed": false,
-              "name": "newBalance",
-              "type": "uint256"
-            }
-          ],
-          "name": "SupplyOrgFeeAsAdmin",
-          "type": "event"
-        }
-      },
-      "links": {},
-      "address": "0x877fc552EE05123A9532Da4511aaA5c6F212ECc0",
-      "transactionHash": "0xeea036107211c9ba1f1518b2156a2cca4c2bb8b5116f18f6db052541727f2810"
-    },
-    "4": {
-      "events": {
-        "0xbdae50de16d265f0e96b065423a95285d520881f57a10a8f87c860cc69a69fe6": {
-          "anonymous": false,
-          "inputs": [
-            {
-              "indexed": false,
-              "name": "wethAddress",
-              "type": "address"
-            }
-          ],
-          "name": "WETHAddressSet",
-          "type": "event"
-        },
-        "0xb0a258c58bd721bcb64542ee0e4e4c843ae58242f908c0681ad82d40d688f1fa": {
-          "anonymous": false,
-          "inputs": [
-            {
-              "indexed": false,
-              "name": "Liquidator",
-              "type": "address"
-            }
-          ],
-          "name": "LiquidatorAdded",
-          "type": "event"
-        },
-        "0x06091797105e9997e06a57873c81a60a419050caf1d0ffedacc53ffc767f84f5": {
-          "anonymous": false,
-          "inputs": [
-            {
-              "indexed": false,
-              "name": "Liquidator",
-              "type": "address"
-            }
-          ],
-          "name": "LiquidatorRemoved",
-          "type": "event"
-        },
-        "0x4ea5606ff36959d6c1a24f693661d800a98dd80c0fb8469a665d2ec7e8313c21": {
-          "anonymous": false,
-          "inputs": [
-            {
-              "indexed": false,
-              "name": "account",
-              "type": "address"
-            },
-            {
-              "indexed": false,
-              "name": "asset",
-              "type": "address"
-            },
-            {
-              "indexed": false,
-              "name": "amount",
-              "type": "uint256"
-            },
-            {
-              "indexed": false,
-              "name": "startingBalance",
-              "type": "uint256"
-            },
-            {
-              "indexed": false,
-              "name": "newBalance",
-              "type": "uint256"
-            }
-          ],
-          "name": "SupplyReceived",
-          "type": "event"
-        },
-        "0x56559a17e3aa8ea4b05036eaf31aeaf9fb71fc1b8865b6389647639940bed030": {
-          "anonymous": false,
-          "inputs": [
-            {
-              "indexed": false,
-              "name": "account",
-              "type": "address"
-            },
-            {
-              "indexed": false,
-              "name": "asset",
-              "type": "address"
-            },
-            {
-              "indexed": false,
-              "name": "amount",
-              "type": "uint256"
-            },
-            {
-              "indexed": false,
-              "name": "startingBalance",
-              "type": "uint256"
-            },
-            {
-              "indexed": false,
-              "name": "newBalance",
-              "type": "uint256"
-            }
-          ],
-          "name": "SupplyWithdrawn",
-          "type": "event"
-        },
-        "0x6b69190ebbb96f162b04dc222ef96416f9dca9a415b6dd183c79424501113e18": {
-          "anonymous": false,
-          "inputs": [
-            {
-              "indexed": false,
-              "name": "account",
-              "type": "address"
-            },
-            {
-              "indexed": false,
-              "name": "asset",
-              "type": "address"
-            },
-            {
-              "indexed": false,
-              "name": "amount",
-              "type": "uint256"
-            },
-            {
-              "indexed": false,
-              "name": "startingBalance",
-              "type": "uint256"
-            },
-            {
-              "indexed": false,
-              "name": "borrowAmountWithFee",
-              "type": "uint256"
-            },
-            {
-              "indexed": false,
-              "name": "newBalance",
-              "type": "uint256"
-            }
-          ],
-          "name": "BorrowTaken",
-          "type": "event"
-        },
-        "0x550e7e464126359c6adc43831f011682856b177df6c49c0af6675dd2a063649d": {
-          "anonymous": false,
-          "inputs": [
-            {
-              "indexed": false,
-              "name": "account",
-              "type": "address"
-            },
-            {
-              "indexed": false,
-              "name": "asset",
-              "type": "address"
-            },
-            {
-              "indexed": false,
-              "name": "amount",
-              "type": "uint256"
-            },
-            {
-              "indexed": false,
-              "name": "startingBalance",
-              "type": "uint256"
-            },
-            {
-              "indexed": false,
-              "name": "newBalance",
-              "type": "uint256"
-            }
-          ],
-          "name": "BorrowRepaid",
-          "type": "event"
-        },
-        "0x0938b1e79e1fd5816573487e5bd6a1e1329ec26f94f401a7b49d4b71d479657a": {
-          "anonymous": false,
-          "inputs": [
-            {
-              "indexed": false,
-              "name": "targetAccount",
-              "type": "address"
-            },
-            {
-              "indexed": false,
-              "name": "assetBorrow",
-              "type": "address"
-            },
-            {
-              "indexed": false,
-              "name": "borrowBalanceBefore",
-              "type": "uint256"
-            },
-            {
-              "indexed": false,
-              "name": "borrowBalanceAccumulated",
-              "type": "uint256"
-            },
-            {
-              "indexed": false,
-              "name": "amountRepaid",
-              "type": "uint256"
-            },
-            {
-              "indexed": false,
-              "name": "borrowBalanceAfter",
-              "type": "uint256"
-            },
-            {
-              "indexed": false,
-              "name": "liquidator",
-              "type": "address"
-            },
-            {
-              "indexed": false,
-              "name": "assetCollateral",
-              "type": "address"
-            },
-            {
-              "indexed": false,
-              "name": "collateralBalanceBefore",
-              "type": "uint256"
-            },
-            {
-              "indexed": false,
-              "name": "collateralBalanceAccumulated",
-              "type": "uint256"
-            },
-            {
-              "indexed": false,
-              "name": "amountSeized",
-              "type": "uint256"
-            },
-            {
-              "indexed": false,
-              "name": "collateralBalanceAfter",
-              "type": "uint256"
-            }
-          ],
-          "name": "BorrowLiquidated",
-          "type": "event"
-        },
-        "0xca4f2f25d0898edd99413412fb94012f9e54ec8142f9b093e7720646a95b16a9": {
-          "anonymous": false,
-          "inputs": [
-            {
-              "indexed": false,
-              "name": "oldPendingAdmin",
-              "type": "address"
-            },
-            {
-              "indexed": false,
-              "name": "newPendingAdmin",
-              "type": "address"
-            }
-          ],
-          "name": "NewPendingAdmin",
-          "type": "event"
-        },
-        "0xf9ffabca9c8276e99321725bcb43fb076a6c66a54b7f21c4e8146d8519b417dc": {
-          "anonymous": false,
-          "inputs": [
-            {
-              "indexed": false,
-              "name": "oldAdmin",
-              "type": "address"
-            },
-            {
-              "indexed": false,
-              "name": "newAdmin",
-              "type": "address"
-            }
-          ],
-          "name": "NewAdmin",
-          "type": "event"
-        },
-        "0x08763b8c90c5db415d7b7f0e18ec87eda82e24e52e2ea8135d44e17db46d85bb": {
-          "anonymous": false,
-          "inputs": [
-            {
-              "indexed": false,
-              "name": "oldOracle",
-              "type": "address"
-            },
-            {
-              "indexed": false,
-              "name": "newOracle",
-              "type": "address"
-            }
-          ],
-          "name": "NewOracle",
-          "type": "event"
-        },
-        "0xb7a6a26f7de915e2ae44a232d6e630a10f686ae27227d2544238ade533117b7a": {
-          "anonymous": false,
-          "inputs": [
-            {
-              "indexed": false,
-              "name": "asset",
-              "type": "address"
-            },
-            {
-              "indexed": false,
-              "name": "interestRateModel",
-              "type": "address"
-            }
-          ],
-          "name": "SupportedMarket",
-          "type": "event"
-        },
-        "0x1f77882929f3fe7461ce3dc42e93ec44215d80313ef2e688d3716e3f29b6552f": {
-          "anonymous": false,
-          "inputs": [
-            {
-              "indexed": false,
-              "name": "oldCollateralRatioMantissa",
-              "type": "uint256"
-            },
-            {
-              "indexed": false,
-              "name": "newCollateralRatioMantissa",
-              "type": "uint256"
-            },
-            {
-              "indexed": false,
-              "name": "oldLiquidationDiscountMantissa",
-              "type": "uint256"
-            },
-            {
-              "indexed": false,
-              "name": "newLiquidationDiscountMantissa",
-              "type": "uint256"
-            }
-          ],
-          "name": "NewRiskParameters",
-          "type": "event"
-        },
-        "0xddf0479a07b0178bbfb5faf3e59335c0824cba499a638f0a4c9909596721ae9c": {
-          "anonymous": false,
-          "inputs": [
-            {
-              "indexed": false,
-              "name": "oldOriginationFeeMantissa",
-              "type": "uint256"
-            },
-            {
-              "indexed": false,
-              "name": "newOriginationFeeMantissa",
-              "type": "uint256"
-            }
-          ],
-          "name": "NewOriginationFee",
-          "type": "event"
-        },
-        "0xd3993418771a1083a564315767fe24b893cd870e40b00ed1866f7aee2847426d": {
-          "anonymous": false,
-          "inputs": [
-            {
-              "indexed": false,
-              "name": "asset",
-              "type": "address"
-            },
-            {
-              "indexed": false,
-              "name": "interestRateModel",
-              "type": "address"
-            }
-          ],
-          "name": "SetMarketInterestRateModel",
-          "type": "event"
-        },
-        "0xcb9f0cda23d6b563fc8e14d8fdada71d2ab7dadccc2e26dc353bf20ea8c5b852": {
-          "anonymous": false,
-          "inputs": [
-            {
-              "indexed": false,
-              "name": "asset",
-              "type": "address"
-            },
-            {
-              "indexed": false,
-              "name": "equityAvailableBefore",
-              "type": "uint256"
-            },
-            {
-              "indexed": false,
-              "name": "amount",
-              "type": "uint256"
-            },
-            {
-              "indexed": false,
-              "name": "owner",
-              "type": "address"
-            }
-          ],
-          "name": "EquityWithdrawn",
-          "type": "event"
-        },
-        "0xe2de4d3f16716b96488257bbb951590474ed394a5e6e31a67989f89ecaced919": {
-          "anonymous": false,
-          "inputs": [
-            {
-              "indexed": false,
-              "name": "asset",
-              "type": "address"
-            }
-          ],
-          "name": "SuspendedMarket",
-          "type": "event"
-        },
-        "0x3c70af01296aef045b2f5c9d3c30b05d4428fd257145b9c7fcd76418e65b5980": {
-          "anonymous": false,
-          "inputs": [
-            {
-              "indexed": false,
-              "name": "newState",
-              "type": "bool"
-            }
-          ],
-          "name": "SetPaused",
-          "type": "event"
-        },
-        "0x6ef188d34b8fac4126790bd81059831348a92504fa4f99a97c9958a1749c63bc": {
-          "anonymous": false,
-          "inputs": [
-            {
-              "indexed": false,
-              "name": "KYCAdmin",
-              "type": "address"
-            }
-          ],
-          "name": "KYCAdminAdded",
-          "type": "event"
-        },
-        "0xe989c3ea74e8447b86355ca10e7b910a5ea9931330517c33e3002727f5e95ee8": {
-          "anonymous": false,
-          "inputs": [
-            {
-              "indexed": false,
-              "name": "KYCAdmin",
-              "type": "address"
-            }
-          ],
-          "name": "KYCAdminRemoved",
-          "type": "event"
-        },
-        "0x2bc7c524d54b7e4ba19f3775f868cebd51c78a33d0e165251903ffea1bbc9c94": {
-          "anonymous": false,
-          "inputs": [
-            {
-              "indexed": false,
-              "name": "KYCCustomer",
-              "type": "address"
-            }
-          ],
-          "name": "KYCCustomerAdded",
-          "type": "event"
-        },
-        "0x76f108f936ee06decdda4e076aa4f3e754ed34002412f2561fec4a13eb447f0f": {
-          "anonymous": false,
-          "inputs": [
-            {
-              "indexed": false,
-              "name": "KYCCustomer",
-              "type": "address"
-            }
-          ],
-          "name": "KYCCustomerRemoved",
-          "type": "event"
-        },
-        "0x45b96fe442630264581b197e84bbada861235052c5a1aadfff9ea4e40a969aa0": {
-          "anonymous": false,
-          "inputs": [
-            {
-              "indexed": false,
-              "name": "error",
-              "type": "uint256"
-            },
-            {
-              "indexed": false,
-              "name": "info",
-              "type": "uint256"
-            },
-            {
-              "indexed": false,
-              "name": "detail",
-              "type": "uint256"
-            }
-          ],
-          "name": "Failure",
-          "type": "event"
-        },
-        "0xa4317c2dd8ca95b5d74e51fdd145f7beb968acdba1579f140fdf7113789f1681": {
-          "anonymous": false,
-          "inputs": [
-            {
-              "indexed": false,
-              "name": "account",
-              "type": "address"
-            },
-            {
-              "indexed": false,
-              "name": "asset",
-              "type": "address"
-            },
-            {
-              "indexed": false,
-              "name": "amount",
-              "type": "uint256"
-            },
-            {
-              "indexed": false,
-              "name": "startingBalance",
-              "type": "uint256"
-            },
-            {
-              "indexed": false,
-              "name": "newBalance",
-              "type": "uint256"
-            }
-          ],
-          "name": "SupplyOrgFeeAsAdmin",
-          "type": "event"
-        },
-        "0x313fab01de4dd08d832ebc6b143db4c6b94f295a806444665fc1a44a7b4dc524": {
-          "anonymous": false,
-          "inputs": [
-            {
-              "indexed": false,
-              "name": "oldCollateralRatioMantissa",
-              "type": "uint256"
-            },
-            {
-              "indexed": false,
-              "name": "newCollateralRatioMantissa",
-              "type": "uint256"
-            },
-            {
-              "indexed": false,
-              "name": "oldLiquidationDiscountMantissa",
-              "type": "uint256"
-            },
-            {
-              "indexed": false,
-              "name": "newLiquidationDiscountMantissa",
-              "type": "uint256"
-            },
-            {
-              "indexed": false,
-              "name": "NewMinimumCollateralRatioMantissa",
-              "type": "uint256"
-            },
-            {
-              "indexed": false,
-              "name": "newMaximumLiquidationDiscountMantissa",
-              "type": "uint256"
-            }
-          ],
-          "name": "NewRiskParameters",
-          "type": "event"
-        }
-      },
-      "links": {},
-      "address": "0x094Aa82872c43031810470317d4D8e3CA9214087",
-      "transactionHash": "0xfcec882a64bc180213f8da5cc6856386c8b35dbfc5301a286dc784cdd1e34740"
-    },
-    "42": {
-      "events": {
-        "0xbdae50de16d265f0e96b065423a95285d520881f57a10a8f87c860cc69a69fe6": {
-          "anonymous": false,
-          "inputs": [
-            {
-              "indexed": false,
-              "name": "wethAddress",
-              "type": "address"
-            }
-          ],
-          "name": "WETHAddressSet",
-          "type": "event"
-        },
-        "0xb0a258c58bd721bcb64542ee0e4e4c843ae58242f908c0681ad82d40d688f1fa": {
-          "anonymous": false,
-          "inputs": [
-            {
-              "indexed": false,
-              "name": "Liquidator",
-              "type": "address"
-            }
-          ],
-          "name": "LiquidatorAdded",
-          "type": "event"
-        },
-        "0x06091797105e9997e06a57873c81a60a419050caf1d0ffedacc53ffc767f84f5": {
-          "anonymous": false,
-          "inputs": [
-            {
-              "indexed": false,
-              "name": "Liquidator",
-              "type": "address"
-            }
-          ],
-          "name": "LiquidatorRemoved",
-          "type": "event"
-        },
-        "0x4ea5606ff36959d6c1a24f693661d800a98dd80c0fb8469a665d2ec7e8313c21": {
-          "anonymous": false,
-          "inputs": [
-            {
-              "indexed": false,
-              "name": "account",
-              "type": "address"
-            },
-            {
-              "indexed": false,
-              "name": "asset",
-              "type": "address"
-            },
-            {
-              "indexed": false,
-              "name": "amount",
-              "type": "uint256"
-            },
-            {
-              "indexed": false,
-              "name": "startingBalance",
-              "type": "uint256"
-            },
-            {
-              "indexed": false,
-              "name": "newBalance",
-              "type": "uint256"
-            }
-          ],
-          "name": "SupplyReceived",
-          "type": "event"
-        },
-        "0xa4317c2dd8ca95b5d74e51fdd145f7beb968acdba1579f140fdf7113789f1681": {
-          "anonymous": false,
-          "inputs": [
-            {
-              "indexed": false,
-              "name": "account",
-              "type": "address"
-            },
-            {
-              "indexed": false,
-              "name": "asset",
-              "type": "address"
-            },
-            {
-              "indexed": false,
-              "name": "amount",
-              "type": "uint256"
-            },
-            {
-              "indexed": false,
-              "name": "startingBalance",
-              "type": "uint256"
-            },
-            {
-              "indexed": false,
-              "name": "newBalance",
-              "type": "uint256"
-            }
-          ],
-          "name": "SupplyOrgFeeAsAdmin",
-          "type": "event"
-        },
-        "0x56559a17e3aa8ea4b05036eaf31aeaf9fb71fc1b8865b6389647639940bed030": {
-          "anonymous": false,
-          "inputs": [
-            {
-              "indexed": false,
-              "name": "account",
-              "type": "address"
-            },
-            {
-              "indexed": false,
-              "name": "asset",
-              "type": "address"
-            },
-            {
-              "indexed": false,
-              "name": "amount",
-              "type": "uint256"
-            },
-            {
-              "indexed": false,
-              "name": "startingBalance",
-              "type": "uint256"
-            },
-            {
-              "indexed": false,
-              "name": "newBalance",
-              "type": "uint256"
-            }
-          ],
-          "name": "SupplyWithdrawn",
-          "type": "event"
-        },
-        "0x6b69190ebbb96f162b04dc222ef96416f9dca9a415b6dd183c79424501113e18": {
-          "anonymous": false,
-          "inputs": [
-            {
-              "indexed": false,
-              "name": "account",
-              "type": "address"
-            },
-            {
-              "indexed": false,
-              "name": "asset",
-              "type": "address"
-            },
-            {
-              "indexed": false,
-              "name": "amount",
-              "type": "uint256"
-            },
-            {
-              "indexed": false,
-              "name": "startingBalance",
-              "type": "uint256"
-            },
-            {
-              "indexed": false,
-              "name": "borrowAmountWithFee",
-              "type": "uint256"
-            },
-            {
-              "indexed": false,
-              "name": "newBalance",
-              "type": "uint256"
-            }
-          ],
-          "name": "BorrowTaken",
-          "type": "event"
-        },
-        "0x550e7e464126359c6adc43831f011682856b177df6c49c0af6675dd2a063649d": {
-          "anonymous": false,
-          "inputs": [
-            {
-              "indexed": false,
-              "name": "account",
-              "type": "address"
-            },
-            {
-              "indexed": false,
-              "name": "asset",
-              "type": "address"
-            },
-            {
-              "indexed": false,
-              "name": "amount",
-              "type": "uint256"
-            },
-            {
-              "indexed": false,
-              "name": "startingBalance",
-              "type": "uint256"
-            },
-            {
-              "indexed": false,
-              "name": "newBalance",
-              "type": "uint256"
-            }
-          ],
-          "name": "BorrowRepaid",
-          "type": "event"
-        },
-        "0x0938b1e79e1fd5816573487e5bd6a1e1329ec26f94f401a7b49d4b71d479657a": {
-          "anonymous": false,
-          "inputs": [
-            {
-              "indexed": false,
-              "name": "targetAccount",
-              "type": "address"
-            },
-            {
-              "indexed": false,
-              "name": "assetBorrow",
-              "type": "address"
-            },
-            {
-              "indexed": false,
-              "name": "borrowBalanceBefore",
-              "type": "uint256"
-            },
-            {
-              "indexed": false,
-              "name": "borrowBalanceAccumulated",
-              "type": "uint256"
-            },
-            {
-              "indexed": false,
-              "name": "amountRepaid",
-              "type": "uint256"
-            },
-            {
-              "indexed": false,
-              "name": "borrowBalanceAfter",
-              "type": "uint256"
-            },
-            {
-              "indexed": false,
-              "name": "liquidator",
-              "type": "address"
-            },
-            {
-              "indexed": false,
-              "name": "assetCollateral",
-              "type": "address"
-            },
-            {
-              "indexed": false,
-              "name": "collateralBalanceBefore",
-              "type": "uint256"
-            },
-            {
-              "indexed": false,
-              "name": "collateralBalanceAccumulated",
-              "type": "uint256"
-            },
-            {
-              "indexed": false,
-              "name": "amountSeized",
-              "type": "uint256"
-            },
-            {
-              "indexed": false,
-              "name": "collateralBalanceAfter",
-              "type": "uint256"
-            }
-          ],
-          "name": "BorrowLiquidated",
-          "type": "event"
-        },
-        "0xca4f2f25d0898edd99413412fb94012f9e54ec8142f9b093e7720646a95b16a9": {
-          "anonymous": false,
-          "inputs": [
-            {
-              "indexed": false,
-              "name": "oldPendingAdmin",
-              "type": "address"
-            },
-            {
-              "indexed": false,
-              "name": "newPendingAdmin",
-              "type": "address"
-            }
-          ],
-          "name": "NewPendingAdmin",
-          "type": "event"
-        },
-        "0xf9ffabca9c8276e99321725bcb43fb076a6c66a54b7f21c4e8146d8519b417dc": {
-          "anonymous": false,
-          "inputs": [
-            {
-              "indexed": false,
-              "name": "oldAdmin",
-              "type": "address"
-            },
-            {
-              "indexed": false,
-              "name": "newAdmin",
-              "type": "address"
-            }
-          ],
-          "name": "NewAdmin",
-          "type": "event"
-        },
-        "0x08763b8c90c5db415d7b7f0e18ec87eda82e24e52e2ea8135d44e17db46d85bb": {
-          "anonymous": false,
-          "inputs": [
-            {
-              "indexed": false,
-              "name": "oldOracle",
-              "type": "address"
-            },
-            {
-              "indexed": false,
-              "name": "newOracle",
-              "type": "address"
-            }
-          ],
-          "name": "NewOracle",
-          "type": "event"
-        },
-        "0xb7a6a26f7de915e2ae44a232d6e630a10f686ae27227d2544238ade533117b7a": {
-          "anonymous": false,
-          "inputs": [
-            {
-              "indexed": false,
-              "name": "asset",
-              "type": "address"
-            },
-            {
-              "indexed": false,
-              "name": "interestRateModel",
-              "type": "address"
-            }
-          ],
-          "name": "SupportedMarket",
-          "type": "event"
-        },
-        "0x1f77882929f3fe7461ce3dc42e93ec44215d80313ef2e688d3716e3f29b6552f": {
-          "anonymous": false,
-          "inputs": [
-            {
-              "indexed": false,
-              "name": "oldCollateralRatioMantissa",
-              "type": "uint256"
-            },
-            {
-              "indexed": false,
-              "name": "newCollateralRatioMantissa",
-              "type": "uint256"
-            },
-            {
-              "indexed": false,
-              "name": "oldLiquidationDiscountMantissa",
-              "type": "uint256"
-            },
-            {
-              "indexed": false,
-              "name": "newLiquidationDiscountMantissa",
-              "type": "uint256"
-            }
-          ],
-          "name": "NewRiskParameters",
-          "type": "event"
-        },
-        "0xddf0479a07b0178bbfb5faf3e59335c0824cba499a638f0a4c9909596721ae9c": {
-          "anonymous": false,
-          "inputs": [
-            {
-              "indexed": false,
-              "name": "oldOriginationFeeMantissa",
-              "type": "uint256"
-            },
-            {
-              "indexed": false,
-              "name": "newOriginationFeeMantissa",
-              "type": "uint256"
-            }
-          ],
-          "name": "NewOriginationFee",
-          "type": "event"
-        },
-        "0xd3993418771a1083a564315767fe24b893cd870e40b00ed1866f7aee2847426d": {
-          "anonymous": false,
-          "inputs": [
-            {
-              "indexed": false,
-              "name": "asset",
-              "type": "address"
-            },
-            {
-              "indexed": false,
-              "name": "interestRateModel",
-              "type": "address"
-            }
-          ],
-          "name": "SetMarketInterestRateModel",
-          "type": "event"
-        },
-        "0xcb9f0cda23d6b563fc8e14d8fdada71d2ab7dadccc2e26dc353bf20ea8c5b852": {
-          "anonymous": false,
-          "inputs": [
-            {
-              "indexed": false,
-              "name": "asset",
-              "type": "address"
-            },
-            {
-              "indexed": false,
-              "name": "equityAvailableBefore",
-              "type": "uint256"
-            },
-            {
-              "indexed": false,
-              "name": "amount",
-              "type": "uint256"
-            },
-            {
-              "indexed": false,
-              "name": "owner",
-              "type": "address"
-            }
-          ],
-          "name": "EquityWithdrawn",
-          "type": "event"
-        },
-        "0xe2de4d3f16716b96488257bbb951590474ed394a5e6e31a67989f89ecaced919": {
-          "anonymous": false,
-          "inputs": [
-            {
-              "indexed": false,
-              "name": "asset",
-              "type": "address"
-            }
-          ],
-          "name": "SuspendedMarket",
-          "type": "event"
-        },
-        "0x3c70af01296aef045b2f5c9d3c30b05d4428fd257145b9c7fcd76418e65b5980": {
-          "anonymous": false,
-          "inputs": [
-            {
-              "indexed": false,
-              "name": "newState",
-              "type": "bool"
-            }
-          ],
-          "name": "SetPaused",
-          "type": "event"
-        },
-        "0x6ef188d34b8fac4126790bd81059831348a92504fa4f99a97c9958a1749c63bc": {
-          "anonymous": false,
-          "inputs": [
-            {
-              "indexed": false,
-              "name": "KYCAdmin",
-              "type": "address"
-            }
-          ],
-          "name": "KYCAdminAdded",
-          "type": "event"
-        },
-        "0xe989c3ea74e8447b86355ca10e7b910a5ea9931330517c33e3002727f5e95ee8": {
-          "anonymous": false,
-          "inputs": [
-            {
-              "indexed": false,
-              "name": "KYCAdmin",
-              "type": "address"
-            }
-          ],
-          "name": "KYCAdminRemoved",
-          "type": "event"
-        },
-        "0x2bc7c524d54b7e4ba19f3775f868cebd51c78a33d0e165251903ffea1bbc9c94": {
-          "anonymous": false,
-          "inputs": [
-            {
-              "indexed": false,
-              "name": "KYCCustomer",
-              "type": "address"
-            }
-          ],
-          "name": "KYCCustomerAdded",
-          "type": "event"
-        },
-        "0x76f108f936ee06decdda4e076aa4f3e754ed34002412f2561fec4a13eb447f0f": {
-          "anonymous": false,
-          "inputs": [
-            {
-              "indexed": false,
-              "name": "KYCCustomer",
-              "type": "address"
-            }
-          ],
-          "name": "KYCCustomerRemoved",
-          "type": "event"
-        },
-        "0x45b96fe442630264581b197e84bbada861235052c5a1aadfff9ea4e40a969aa0": {
-          "anonymous": false,
-          "inputs": [
-            {
-              "indexed": false,
-              "name": "error",
-              "type": "uint256"
-            },
-            {
-              "indexed": false,
-              "name": "info",
-              "type": "uint256"
-            },
-            {
-              "indexed": false,
-              "name": "detail",
-              "type": "uint256"
-            }
-          ],
-          "name": "Failure",
-          "type": "event"
-        },
-        "0x313fab01de4dd08d832ebc6b143db4c6b94f295a806444665fc1a44a7b4dc524": {
-          "anonymous": false,
-          "inputs": [
-            {
-              "indexed": false,
-              "name": "oldCollateralRatioMantissa",
-              "type": "uint256"
-            },
-            {
-              "indexed": false,
-              "name": "newCollateralRatioMantissa",
-              "type": "uint256"
-            },
-            {
-              "indexed": false,
-              "name": "oldLiquidationDiscountMantissa",
-              "type": "uint256"
-            },
-            {
-              "indexed": false,
-              "name": "newLiquidationDiscountMantissa",
-              "type": "uint256"
-            },
-            {
-              "indexed": false,
-              "name": "NewMinimumCollateralRatioMantissa",
-              "type": "uint256"
-            },
-            {
-              "indexed": false,
-              "name": "newMaximumLiquidationDiscountMantissa",
-              "type": "uint256"
-            }
-          ],
-          "name": "NewRiskParameters",
-          "type": "event"
-        }
-      },
-      "links": {},
-      "address": "0x9ED5857aC21f9E26cA6fD3a7be77fB868aF2363B",
-      "transactionHash": "0x268f9e8e43c11a105a184530a49555f7f37d825a4d746d8f631593a1122af92d"
-    }
-  },
+  "networks": {},
   "schemaVersion": "3.2.5",
-  "updatedAt": "2021-01-02T06:42:37.033Z",
+  "updatedAt": "2021-01-02T06:52:53.678Z",
   "devdoc": {
     "methods": {
       "_acceptAdmin()": {
