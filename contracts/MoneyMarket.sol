@@ -6,7 +6,7 @@ import "./SafeToken.sol";
 import "./ChainLink.sol";
 import "./AlkemiWETH.sol";
 
-contract MoneyMarket is Exponential, SafeToken {
+contract MoneyMarketV11 is Exponential, SafeToken {
 
     uint internal initialInterestIndex;
     uint internal defaultOriginationFee; 
@@ -1458,7 +1458,7 @@ contract MoneyMarket is Exponential, SafeToken {
      * @param requestedAmount The amount to withdraw (or -1 for max)
      * @return uint 0=success, otherwise a failure (see ErrorReporter.sol for details)
      */
-    function withdraw(address asset, uint requestedAmount) public isKYCVerifiedCustomer returns (uint) {
+    function withdraw(address asset, uint requestedAmount) public returns (uint) {
         if (paused) {
             return fail(Error.CONTRACT_PAUSED, FailureInfo.WITHDRAW_CONTRACT_PAUSED);
         }
@@ -1748,7 +1748,7 @@ contract MoneyMarket is Exponential, SafeToken {
      * @param amount The amount to repay (or -1 for max)
      * @return uint 0=success, otherwise a failure (see ErrorReporter.sol for details)
      */
-    function repayBorrow(address asset, uint amount) public payable isKYCVerifiedCustomer returns (uint) {
+    function repayBorrow(address asset, uint amount) public payable returns (uint) {
         if (paused) {
             revertEtherToUser(msg.sender,msg.value);
             return fail(Error.CONTRACT_PAUSED, FailureInfo.REPAY_BORROW_CONTRACT_PAUSED);
@@ -1909,7 +1909,7 @@ contract MoneyMarket is Exponential, SafeToken {
      * @param requestedAmountClose The amount to repay (or -1 for max)
      * @return uint 0=success, otherwise a failure (see ErrorReporter.sol for details)
      */
-    function liquidateBorrow(address targetAccount, address assetBorrow, address assetCollateral, uint requestedAmountClose) public isKYCVerifiedCustomer isLiquidator returns (uint) {
+    function liquidateBorrow(address targetAccount, address assetBorrow, address assetCollateral, uint requestedAmountClose) public isLiquidator returns (uint) {
         if (paused) {
             return fail(Error.CONTRACT_PAUSED, FailureInfo.LIQUIDATE_CONTRACT_PAUSED);
         }
@@ -2037,7 +2037,6 @@ contract MoneyMarket is Exponential, SafeToken {
                 localResults.closeBorrowAmount_TargetUnderwaterAsset = localResults.maxCloseableBorrowAmount_TargetUnderwaterAsset;
                 (err, localResults.reimburseAmount) = sub(requestedAmountClose,localResults.maxCloseableBorrowAmount_TargetUnderwaterAsset); // reimbursement called at the end to make sure function does not have any other errors
                 if (err != Error.NO_ERROR) {
-                    revertEtherToUser(msg.sender,msg.value);
                     return fail(err, FailureInfo.REPAY_BORROW_NEW_TOTAL_BALANCE_CALCULATION_FAILED);
                 }
             } else {
