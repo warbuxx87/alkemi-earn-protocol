@@ -178489,10 +178489,570 @@
       "links": {},
       "address": "0xe7F6672c2CDE6b4266334D4C5FBE63Fd8E581285",
       "transactionHash": "0x5ad5db264e063a3749e76b6bc5ba6a98120f40c6ce2568329a6ff48b150335ad"
+    },
+    "1619737787771": {
+      "events": {
+        "0xbdae50de16d265f0e96b065423a95285d520881f57a10a8f87c860cc69a69fe6": {
+          "anonymous": false,
+          "inputs": [
+            {
+              "indexed": false,
+              "name": "wethAddress",
+              "type": "address"
+            }
+          ],
+          "name": "WETHAddressSet",
+          "type": "event",
+          "signature": "0xbdae50de16d265f0e96b065423a95285d520881f57a10a8f87c860cc69a69fe6"
+        },
+        "0xb0a258c58bd721bcb64542ee0e4e4c843ae58242f908c0681ad82d40d688f1fa": {
+          "anonymous": false,
+          "inputs": [
+            {
+              "indexed": false,
+              "name": "Liquidator",
+              "type": "address"
+            }
+          ],
+          "name": "LiquidatorAdded",
+          "type": "event",
+          "signature": "0xb0a258c58bd721bcb64542ee0e4e4c843ae58242f908c0681ad82d40d688f1fa"
+        },
+        "0x06091797105e9997e06a57873c81a60a419050caf1d0ffedacc53ffc767f84f5": {
+          "anonymous": false,
+          "inputs": [
+            {
+              "indexed": false,
+              "name": "Liquidator",
+              "type": "address"
+            }
+          ],
+          "name": "LiquidatorRemoved",
+          "type": "event",
+          "signature": "0x06091797105e9997e06a57873c81a60a419050caf1d0ffedacc53ffc767f84f5"
+        },
+        "0x4ea5606ff36959d6c1a24f693661d800a98dd80c0fb8469a665d2ec7e8313c21": {
+          "anonymous": false,
+          "inputs": [
+            {
+              "indexed": false,
+              "name": "account",
+              "type": "address"
+            },
+            {
+              "indexed": false,
+              "name": "asset",
+              "type": "address"
+            },
+            {
+              "indexed": false,
+              "name": "amount",
+              "type": "uint256"
+            },
+            {
+              "indexed": false,
+              "name": "startingBalance",
+              "type": "uint256"
+            },
+            {
+              "indexed": false,
+              "name": "newBalance",
+              "type": "uint256"
+            }
+          ],
+          "name": "SupplyReceived",
+          "type": "event",
+          "signature": "0x4ea5606ff36959d6c1a24f693661d800a98dd80c0fb8469a665d2ec7e8313c21"
+        },
+        "0xa4317c2dd8ca95b5d74e51fdd145f7beb968acdba1579f140fdf7113789f1681": {
+          "anonymous": false,
+          "inputs": [
+            {
+              "indexed": false,
+              "name": "account",
+              "type": "address"
+            },
+            {
+              "indexed": false,
+              "name": "asset",
+              "type": "address"
+            },
+            {
+              "indexed": false,
+              "name": "amount",
+              "type": "uint256"
+            },
+            {
+              "indexed": false,
+              "name": "startingBalance",
+              "type": "uint256"
+            },
+            {
+              "indexed": false,
+              "name": "newBalance",
+              "type": "uint256"
+            }
+          ],
+          "name": "SupplyOrgFeeAsAdmin",
+          "type": "event",
+          "signature": "0xa4317c2dd8ca95b5d74e51fdd145f7beb968acdba1579f140fdf7113789f1681"
+        },
+        "0x56559a17e3aa8ea4b05036eaf31aeaf9fb71fc1b8865b6389647639940bed030": {
+          "anonymous": false,
+          "inputs": [
+            {
+              "indexed": false,
+              "name": "account",
+              "type": "address"
+            },
+            {
+              "indexed": false,
+              "name": "asset",
+              "type": "address"
+            },
+            {
+              "indexed": false,
+              "name": "amount",
+              "type": "uint256"
+            },
+            {
+              "indexed": false,
+              "name": "startingBalance",
+              "type": "uint256"
+            },
+            {
+              "indexed": false,
+              "name": "newBalance",
+              "type": "uint256"
+            }
+          ],
+          "name": "SupplyWithdrawn",
+          "type": "event",
+          "signature": "0x56559a17e3aa8ea4b05036eaf31aeaf9fb71fc1b8865b6389647639940bed030"
+        },
+        "0x6b69190ebbb96f162b04dc222ef96416f9dca9a415b6dd183c79424501113e18": {
+          "anonymous": false,
+          "inputs": [
+            {
+              "indexed": false,
+              "name": "account",
+              "type": "address"
+            },
+            {
+              "indexed": false,
+              "name": "asset",
+              "type": "address"
+            },
+            {
+              "indexed": false,
+              "name": "amount",
+              "type": "uint256"
+            },
+            {
+              "indexed": false,
+              "name": "startingBalance",
+              "type": "uint256"
+            },
+            {
+              "indexed": false,
+              "name": "borrowAmountWithFee",
+              "type": "uint256"
+            },
+            {
+              "indexed": false,
+              "name": "newBalance",
+              "type": "uint256"
+            }
+          ],
+          "name": "BorrowTaken",
+          "type": "event",
+          "signature": "0x6b69190ebbb96f162b04dc222ef96416f9dca9a415b6dd183c79424501113e18"
+        },
+        "0x550e7e464126359c6adc43831f011682856b177df6c49c0af6675dd2a063649d": {
+          "anonymous": false,
+          "inputs": [
+            {
+              "indexed": false,
+              "name": "account",
+              "type": "address"
+            },
+            {
+              "indexed": false,
+              "name": "asset",
+              "type": "address"
+            },
+            {
+              "indexed": false,
+              "name": "amount",
+              "type": "uint256"
+            },
+            {
+              "indexed": false,
+              "name": "startingBalance",
+              "type": "uint256"
+            },
+            {
+              "indexed": false,
+              "name": "newBalance",
+              "type": "uint256"
+            }
+          ],
+          "name": "BorrowRepaid",
+          "type": "event",
+          "signature": "0x550e7e464126359c6adc43831f011682856b177df6c49c0af6675dd2a063649d"
+        },
+        "0x0938b1e79e1fd5816573487e5bd6a1e1329ec26f94f401a7b49d4b71d479657a": {
+          "anonymous": false,
+          "inputs": [
+            {
+              "indexed": false,
+              "name": "targetAccount",
+              "type": "address"
+            },
+            {
+              "indexed": false,
+              "name": "assetBorrow",
+              "type": "address"
+            },
+            {
+              "indexed": false,
+              "name": "borrowBalanceBefore",
+              "type": "uint256"
+            },
+            {
+              "indexed": false,
+              "name": "borrowBalanceAccumulated",
+              "type": "uint256"
+            },
+            {
+              "indexed": false,
+              "name": "amountRepaid",
+              "type": "uint256"
+            },
+            {
+              "indexed": false,
+              "name": "borrowBalanceAfter",
+              "type": "uint256"
+            },
+            {
+              "indexed": false,
+              "name": "liquidator",
+              "type": "address"
+            },
+            {
+              "indexed": false,
+              "name": "assetCollateral",
+              "type": "address"
+            },
+            {
+              "indexed": false,
+              "name": "collateralBalanceBefore",
+              "type": "uint256"
+            },
+            {
+              "indexed": false,
+              "name": "collateralBalanceAccumulated",
+              "type": "uint256"
+            },
+            {
+              "indexed": false,
+              "name": "amountSeized",
+              "type": "uint256"
+            },
+            {
+              "indexed": false,
+              "name": "collateralBalanceAfter",
+              "type": "uint256"
+            }
+          ],
+          "name": "BorrowLiquidated",
+          "type": "event",
+          "signature": "0x0938b1e79e1fd5816573487e5bd6a1e1329ec26f94f401a7b49d4b71d479657a"
+        },
+        "0xca4f2f25d0898edd99413412fb94012f9e54ec8142f9b093e7720646a95b16a9": {
+          "anonymous": false,
+          "inputs": [
+            {
+              "indexed": false,
+              "name": "oldPendingAdmin",
+              "type": "address"
+            },
+            {
+              "indexed": false,
+              "name": "newPendingAdmin",
+              "type": "address"
+            }
+          ],
+          "name": "NewPendingAdmin",
+          "type": "event",
+          "signature": "0xca4f2f25d0898edd99413412fb94012f9e54ec8142f9b093e7720646a95b16a9"
+        },
+        "0xf9ffabca9c8276e99321725bcb43fb076a6c66a54b7f21c4e8146d8519b417dc": {
+          "anonymous": false,
+          "inputs": [
+            {
+              "indexed": false,
+              "name": "oldAdmin",
+              "type": "address"
+            },
+            {
+              "indexed": false,
+              "name": "newAdmin",
+              "type": "address"
+            }
+          ],
+          "name": "NewAdmin",
+          "type": "event",
+          "signature": "0xf9ffabca9c8276e99321725bcb43fb076a6c66a54b7f21c4e8146d8519b417dc"
+        },
+        "0x08763b8c90c5db415d7b7f0e18ec87eda82e24e52e2ea8135d44e17db46d85bb": {
+          "anonymous": false,
+          "inputs": [
+            {
+              "indexed": false,
+              "name": "oldOracle",
+              "type": "address"
+            },
+            {
+              "indexed": false,
+              "name": "newOracle",
+              "type": "address"
+            }
+          ],
+          "name": "NewOracle",
+          "type": "event",
+          "signature": "0x08763b8c90c5db415d7b7f0e18ec87eda82e24e52e2ea8135d44e17db46d85bb"
+        },
+        "0xb7a6a26f7de915e2ae44a232d6e630a10f686ae27227d2544238ade533117b7a": {
+          "anonymous": false,
+          "inputs": [
+            {
+              "indexed": false,
+              "name": "asset",
+              "type": "address"
+            },
+            {
+              "indexed": false,
+              "name": "interestRateModel",
+              "type": "address"
+            }
+          ],
+          "name": "SupportedMarket",
+          "type": "event",
+          "signature": "0xb7a6a26f7de915e2ae44a232d6e630a10f686ae27227d2544238ade533117b7a"
+        },
+        "0x313fab01de4dd08d832ebc6b143db4c6b94f295a806444665fc1a44a7b4dc524": {
+          "anonymous": false,
+          "inputs": [
+            {
+              "indexed": false,
+              "name": "oldCollateralRatioMantissa",
+              "type": "uint256"
+            },
+            {
+              "indexed": false,
+              "name": "newCollateralRatioMantissa",
+              "type": "uint256"
+            },
+            {
+              "indexed": false,
+              "name": "oldLiquidationDiscountMantissa",
+              "type": "uint256"
+            },
+            {
+              "indexed": false,
+              "name": "newLiquidationDiscountMantissa",
+              "type": "uint256"
+            },
+            {
+              "indexed": false,
+              "name": "NewMinimumCollateralRatioMantissa",
+              "type": "uint256"
+            },
+            {
+              "indexed": false,
+              "name": "newMaximumLiquidationDiscountMantissa",
+              "type": "uint256"
+            }
+          ],
+          "name": "NewRiskParameters",
+          "type": "event",
+          "signature": "0x313fab01de4dd08d832ebc6b143db4c6b94f295a806444665fc1a44a7b4dc524"
+        },
+        "0xddf0479a07b0178bbfb5faf3e59335c0824cba499a638f0a4c9909596721ae9c": {
+          "anonymous": false,
+          "inputs": [
+            {
+              "indexed": false,
+              "name": "oldOriginationFeeMantissa",
+              "type": "uint256"
+            },
+            {
+              "indexed": false,
+              "name": "newOriginationFeeMantissa",
+              "type": "uint256"
+            }
+          ],
+          "name": "NewOriginationFee",
+          "type": "event",
+          "signature": "0xddf0479a07b0178bbfb5faf3e59335c0824cba499a638f0a4c9909596721ae9c"
+        },
+        "0xd3993418771a1083a564315767fe24b893cd870e40b00ed1866f7aee2847426d": {
+          "anonymous": false,
+          "inputs": [
+            {
+              "indexed": false,
+              "name": "asset",
+              "type": "address"
+            },
+            {
+              "indexed": false,
+              "name": "interestRateModel",
+              "type": "address"
+            }
+          ],
+          "name": "SetMarketInterestRateModel",
+          "type": "event",
+          "signature": "0xd3993418771a1083a564315767fe24b893cd870e40b00ed1866f7aee2847426d"
+        },
+        "0xcb9f0cda23d6b563fc8e14d8fdada71d2ab7dadccc2e26dc353bf20ea8c5b852": {
+          "anonymous": false,
+          "inputs": [
+            {
+              "indexed": false,
+              "name": "asset",
+              "type": "address"
+            },
+            {
+              "indexed": false,
+              "name": "equityAvailableBefore",
+              "type": "uint256"
+            },
+            {
+              "indexed": false,
+              "name": "amount",
+              "type": "uint256"
+            },
+            {
+              "indexed": false,
+              "name": "owner",
+              "type": "address"
+            }
+          ],
+          "name": "EquityWithdrawn",
+          "type": "event",
+          "signature": "0xcb9f0cda23d6b563fc8e14d8fdada71d2ab7dadccc2e26dc353bf20ea8c5b852"
+        },
+        "0xe2de4d3f16716b96488257bbb951590474ed394a5e6e31a67989f89ecaced919": {
+          "anonymous": false,
+          "inputs": [
+            {
+              "indexed": false,
+              "name": "asset",
+              "type": "address"
+            }
+          ],
+          "name": "SuspendedMarket",
+          "type": "event",
+          "signature": "0xe2de4d3f16716b96488257bbb951590474ed394a5e6e31a67989f89ecaced919"
+        },
+        "0x3c70af01296aef045b2f5c9d3c30b05d4428fd257145b9c7fcd76418e65b5980": {
+          "anonymous": false,
+          "inputs": [
+            {
+              "indexed": false,
+              "name": "newState",
+              "type": "bool"
+            }
+          ],
+          "name": "SetPaused",
+          "type": "event",
+          "signature": "0x3c70af01296aef045b2f5c9d3c30b05d4428fd257145b9c7fcd76418e65b5980"
+        },
+        "0x6ef188d34b8fac4126790bd81059831348a92504fa4f99a97c9958a1749c63bc": {
+          "anonymous": false,
+          "inputs": [
+            {
+              "indexed": false,
+              "name": "KYCAdmin",
+              "type": "address"
+            }
+          ],
+          "name": "KYCAdminAdded",
+          "type": "event",
+          "signature": "0x6ef188d34b8fac4126790bd81059831348a92504fa4f99a97c9958a1749c63bc"
+        },
+        "0xe989c3ea74e8447b86355ca10e7b910a5ea9931330517c33e3002727f5e95ee8": {
+          "anonymous": false,
+          "inputs": [
+            {
+              "indexed": false,
+              "name": "KYCAdmin",
+              "type": "address"
+            }
+          ],
+          "name": "KYCAdminRemoved",
+          "type": "event",
+          "signature": "0xe989c3ea74e8447b86355ca10e7b910a5ea9931330517c33e3002727f5e95ee8"
+        },
+        "0x2bc7c524d54b7e4ba19f3775f868cebd51c78a33d0e165251903ffea1bbc9c94": {
+          "anonymous": false,
+          "inputs": [
+            {
+              "indexed": false,
+              "name": "KYCCustomer",
+              "type": "address"
+            }
+          ],
+          "name": "KYCCustomerAdded",
+          "type": "event",
+          "signature": "0x2bc7c524d54b7e4ba19f3775f868cebd51c78a33d0e165251903ffea1bbc9c94"
+        },
+        "0x76f108f936ee06decdda4e076aa4f3e754ed34002412f2561fec4a13eb447f0f": {
+          "anonymous": false,
+          "inputs": [
+            {
+              "indexed": false,
+              "name": "KYCCustomer",
+              "type": "address"
+            }
+          ],
+          "name": "KYCCustomerRemoved",
+          "type": "event",
+          "signature": "0x76f108f936ee06decdda4e076aa4f3e754ed34002412f2561fec4a13eb447f0f"
+        },
+        "0x45b96fe442630264581b197e84bbada861235052c5a1aadfff9ea4e40a969aa0": {
+          "anonymous": false,
+          "inputs": [
+            {
+              "indexed": false,
+              "name": "error",
+              "type": "uint256"
+            },
+            {
+              "indexed": false,
+              "name": "info",
+              "type": "uint256"
+            },
+            {
+              "indexed": false,
+              "name": "detail",
+              "type": "uint256"
+            }
+          ],
+          "name": "Failure",
+          "type": "event",
+          "signature": "0x45b96fe442630264581b197e84bbada861235052c5a1aadfff9ea4e40a969aa0"
+        }
+      },
+      "links": {},
+      "address": "0x1a1eBa88d092CDdb6cFb5C28fE0274b89B782794",
+      "transactionHash": "0x704e4435c1b0d6e7aaa9cd491de5978f0db2486fe377ddb4dacbbe55ab37dbee"
     }
   },
   "schemaVersion": "3.0.22",
-  "updatedAt": "2021-04-29T21:34:07.690Z",
+  "updatedAt": "2021-04-29T23:10:25.257Z",
+  "networkType": "ethereum",
   "devdoc": {
     "methods": {
       "_acceptAdmin()": {
