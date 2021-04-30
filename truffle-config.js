@@ -4,7 +4,7 @@
 const HDWalletProvider = require("truffle-hdwallet-provider");
 const fs = require("fs");
 const mnemonic = fs
-	.readFileSync(".mnemonic")
+	.readFileSync(".mnemonic2")
 	.toString()
 	.trim();
 const infuraKey = "***REMOVED***";
