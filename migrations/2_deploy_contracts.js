@@ -5,6 +5,7 @@ var Liquidator = artifacts.require("./Liquidator.sol");
 var LiquidationChecker = artifacts.require("./LiquidationChecker.sol");
 var ChainLink = artifacts.require("ChainLink.sol");
 var AlkemiWETH = artifacts.require("AlkemiWETH.sol");
+var AlkemiRateModel = artifacts.require("AlkemiRateModel.sol");
 var StandardInterestRateModel = artifacts.require(
 	"./StandardInterestRateModel.sol"
 );
@@ -26,7 +27,7 @@ module.exports = async (deployer, network, accounts) => {
 		// );
 		// await deployer.deploy(MoneyMarket);
 		// await deployer.deploy(ChainLink);
-		// await deployer.deploy(AlkemiWETH);
+		await deployer.deploy(AlkemiWETH);
 		// await deployer.deploy(Liquidator, deploymentConfig.RINKEBY.MONEY_MARKET);
 		// await deployer.deploy(
 		// 	LiquidationChecker,
@@ -34,6 +35,21 @@ module.exports = async (deployer, network, accounts) => {
 		// 	deploymentConfig.RINKEBY.Liquidator,
 		// 	true
 		// );
+		await deployer.deploy(Liquidator, MoneyMarket.address);
+		const moneyMarket = await MoneyMarket.deployed();
+		const liquidator = await MoneyMarket.deployed();
+		await deployer.deploy(
+			AlkemiRateModel,
+			"Rate Model",
+			50,
+			2000,
+			100,
+			8000,
+			400,
+			3000,
+			moneyMarket.address,
+			liquidator.address
+		);
 	} else if (network == "ropsten") {
 		// await deployer.deploy(PriceOracle, deploymentConfig.ROPSTEN.POSTER);
 		// await deployer.deploy(

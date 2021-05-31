@@ -1206,8 +1206,8 @@
     "version": "0.4.24+commit.e67f0147.Emscripten.clang"
   },
   "networks": {},
-  "schemaVersion": "3.2.3",
-  "updatedAt": "2020-12-31T04:11:38.546Z",
+  "schemaVersion": "3.4.0",
+  "updatedAt": "2021-05-29T13:39:00.569Z",
   "networkType": "ethereum",
   "devdoc": {
     "methods": {
