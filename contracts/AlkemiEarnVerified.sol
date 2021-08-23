@@ -1478,7 +1478,7 @@ contract AlkemiEarnVerified is Exponential, SafeToken {
                 fail(Error.CONTRACT_PAUSED, FailureInfo.SUPPLY_CONTRACT_PAUSED);
         }
 
-        refreshAlkSupplyIndex(asset, msg.sender);
+        refreshAlkSupplyIndex(asset, msg.sender, true);
 
         Market storage market = markets[asset];
         Balance storage balance = supplyBalances[msg.sender][asset];
@@ -1705,7 +1705,7 @@ contract AlkemiEarnVerified is Exponential, SafeToken {
                 );
         }
 
-        refreshAlkSupplyIndex(asset, msg.sender);
+        refreshAlkSupplyIndex(asset, msg.sender, true);
 
         Market storage market = markets[asset];
         Balance storage supplyBalance = supplyBalances[msg.sender][asset];
@@ -2180,7 +2180,7 @@ contract AlkemiEarnVerified is Exponential, SafeToken {
                     FailureInfo.REPAY_BORROW_CONTRACT_PAUSED
                 );
         }
-        refreshAlkBorrowIndex(asset, msg.sender);
+        refreshAlkBorrowIndex(asset, msg.sender, true);
         PayBorrowLocalVars memory localResults;
         Market storage market = markets[asset];
         Balance storage borrowBalance = borrowBalances[msg.sender][asset];
@@ -2464,9 +2464,9 @@ contract AlkemiEarnVerified is Exponential, SafeToken {
                 FailureInfo.LIQUIDATOR_CHECK_FAILED
             );
         }
-        refreshAlkSupplyIndex(assetCollateral, targetAccount);
-        refreshAlkSupplyIndex(assetCollateral, msg.sender);
-        refreshAlkBorrowIndex(assetBorrow, targetAccount);
+        refreshAlkSupplyIndex(assetCollateral, targetAccount, true);
+        refreshAlkSupplyIndex(assetCollateral, msg.sender, true);
+        refreshAlkBorrowIndex(assetBorrow, targetAccount, true);
         LiquidateLocalVars memory localResults;
         // Copy these addresses into the struct for use with `emitLiquidationEvent`
         // We'll use localResults.liquidator inside this function for clarity vs using msg.sender.
@@ -3255,7 +3255,7 @@ contract AlkemiEarnVerified is Exponential, SafeToken {
             return
                 fail(Error.CONTRACT_PAUSED, FailureInfo.BORROW_CONTRACT_PAUSED);
         }
-        refreshAlkBorrowIndex(asset, msg.sender);
+        refreshAlkBorrowIndex(asset, msg.sender, true);
         BorrowLocalVars memory localResults;
         Market storage market = markets[asset];
         Balance storage borrowBalance = borrowBalances[msg.sender][asset];
@@ -3502,7 +3502,7 @@ contract AlkemiEarnVerified is Exponential, SafeToken {
         uint256 amount,
         uint256 newSupplyIndex
     ) private {
-        refreshAlkSupplyIndex(asset, admin);
+        refreshAlkSupplyIndex(asset, admin, true);
         uint256 originationFeeRepaid = 0;
         if (originationFeeBalance[user][asset] != 0) {
             if (amount < originationFeeBalance[user][asset]) {
@@ -3583,24 +3583,26 @@ contract AlkemiEarnVerified is Exponential, SafeToken {
      * @notice Trigger the underlying Reward Control contract to accrue ALK supply rewards for the supplier on the specified market
      * @param market The address of the market to accrue rewards
      * @param supplier The address of the supplier to accrue rewards
+     * @param isVerified Verified / Public protocol
      */
-    function refreshAlkSupplyIndex(address market, address supplier) internal {
+    function refreshAlkSupplyIndex(address market, address supplier, bool isVerified) internal {
         if (address(rewardControl) == address(0)) {
             return;
         }
-        rewardControl.refreshAlkSupplyIndex(market, supplier);
+        rewardControl.refreshAlkSupplyIndex(market, supplier, isVerified);
     }
 
     /**
      * @notice Trigger the underlying Reward Control contract to accrue ALK borrow rewards for the borrower on the specified market
      * @param market The address of the market to accrue rewards
      * @param borrower The address of the borrower to accrue rewards
+     * @param isVerified Verified / Public protocol
      */
-    function refreshAlkBorrowIndex(address market, address borrower) internal {
+    function refreshAlkBorrowIndex(address market, address borrower, bool isVerified) internal {
         if (address(rewardControl) == address(0)) {
             return;
         }
-        rewardControl.refreshAlkBorrowIndex(market, borrower);
+        rewardControl.refreshAlkBorrowIndex(market, borrower, isVerified);
     }
 
     function getMarketBalances(address asset)
